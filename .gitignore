@@ -1,0 +1,8 @@
+# резервні копії й експорти бази з браузера — не публікуємо
+*.bak
+*.tmp
+*.log
+swiss64_database_*.json
+Thumbs.db
+desktop.ini
+.vscode/

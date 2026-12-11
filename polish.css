@@ -1,0 +1,43 @@
+/* ============================================================================
+   Анімації й дрібні візуальні деталі (polish.js). Усе вимикається системною опцією
+   «зменшити рух» або перемикачем у меню (localStorage fxOff=1).
+   ========================================================================== */
+@keyframes fxIn   { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:none; } }
+@keyframes fxNew  { 0% { box-shadow:0 0 0 0 rgba(90,200,140,.0); background-color:rgba(90,200,140,.30); transform:scale(.97); }
+                    40% { box-shadow:0 0 0 4px rgba(90,200,140,.45); transform:scale(1.01); }
+                    100% { box-shadow:0 0 0 0 rgba(90,200,140,0); background-color:transparent; transform:none; } }
+@keyframes fxToast { from { opacity:0; transform:translateX(24px) scale(.97); } to { opacity:1; transform:none; } }
+@keyframes fxPop  { 0% { transform:scale(1); } 40% { transform:scale(1.12); } 100% { transform:scale(1); } }
+
+/* вхід екрана: контент плавно «виїжджає», блоки з невеликою затримкою */
+#view.fx-enter { animation: fxIn .28s ease both; }
+#view.fx-enter .fx-item { animation: fxIn .38s ease both; animation-delay: calc(var(--fxi, 0) * 36ms); }
+
+/* нова пара / новий матч */
+.fx-new { animation: fxNew 1.4s ease-out both; border-radius: 14px; }
+
+/* тости */
+.toast-container > * { animation: fxToast .28s ease both; }
+
+/* hover-ефекти карток, рядків, кнопок */
+.card, .match-card, .tournament-row { transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
+.match-card:hover { transform: translateY(-2px); box-shadow: 0 10px 26px rgba(2,2,30,.45); }
+tbody tr { transition: background .15s ease; }
+tbody tr:hover { background: rgba(120,150,255,.09); }
+.btn { transition: transform .12s ease, filter .15s ease, background .18s ease, box-shadow .18s ease; }
+.btn:not([disabled]):hover { transform: translateY(-1px); filter: brightness(1.08); }
+.btn:not([disabled]):active { transform: translateY(0) scale(.97); }
+.nav-item { transition: background .15s ease, color .15s ease, transform .15s ease; }
+.nav-item:hover { transform: translateX(2px); }
+.nav-item.active { box-shadow: inset 3px 0 0 var(--accent, #4f8cff); }
+
+/* лічильники, що щойно змінились */
+.fx-pop { display:inline-block; animation: fxPop .45s ease; }
+
+/* перемикач вимкнено */
+body.fx-off #view.fx-enter, body.fx-off #view.fx-enter .fx-item, body.fx-off .fx-new,
+body.fx-off .toast-container > *, body.fx-off .fx-pop { animation: none !important; }
+body.fx-off .match-card:hover, body.fx-off .btn:hover, body.fx-off .nav-item:hover { transform: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  #view.fx-enter, #view.fx-enter .fx-item, .fx-new, .fx-pop { animation: none !important; }
+}
