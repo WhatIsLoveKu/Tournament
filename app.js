@@ -3467,9 +3467,17 @@ function renderPlayerStatsBlock(match,side,opts){
   const isCS=matchCleanSheetForSide(match,side);
   const roundIdentifier=(opts.context==="swiss"||opts.context==="group")?opts.roundNumber:(opts.context==="playoff"?match.roundKey:null);
   const usedElsewhere=usedFootballerIdsForMatchContext(match,side,opts.context,roundIdentifier);
-  const hints=recentFootballerIdsForTeam(teamId).filter(fid=>!arr.some(s=>s.fid===fid)&&!usedElsewhere.has(fid));
-  const hintSet=new Set(hints);
-  const others=app.database.footballers.filter(f=>!hintSet.has(f.id)&&!arr.some(s=>s.fid===f.id)&&!usedElsewhere.has(f.id)).sort((a,b)=>a.name.localeCompare(b.name,"uk"));
+  /* Список «обрати футболіста» (тисячі рядків × 64 команди раунду) будується лише коли блок відкривають —
+     інакше екран раунду будувався секунди (на телефоні — довше). Відкритий одразу блок — будується одразу. */
+  const optionsHtml=()=>{
+    const hints=recentFootballerIdsForTeam(teamId).filter(fid=>!arr.some(s=>s.fid===fid)&&!usedElsewhere.has(fid));
+    const hintSet=new Set(hints);
+    const others=app.database.footballers.filter(f=>!hintSet.has(f.id)&&!arr.some(s=>s.fid===f.id)&&!usedElsewhere.has(f.id)).sort((a,b)=>a.name.localeCompare(b.name,"uk"));
+    return `${hints.length?`<optgroup label="Нещодавно грав(ла) за ${esc(team.name)}">${hints.map(fid=>{const f=getFootballer(fid);return `<option value="${fid}">${esc(f.name)} (${esc(f.pos)})</option>`;}).join("")}</optgroup>`:""}
+          ${others.length?`<optgroup label="Усі футболісти">${others.map(f=>`<option value="${f.id}">${esc(f.name)} (${esc(f.pos)})</option>`).join("")}</optgroup>`:""}`;
+  };
+  const lazyKey=`${match.id}_${side}`;
+  if(!arr.length) PSTAT_LAZY_OPTIONS.set(lazyKey,optionsHtml);
   const initialRows=arr.map(s=>renderPstatRow(s.fid,s,isCS)).join("");
   return `<details class="pstat-details" ${arr.length?"open":""}>
     <summary>🧑 Статистика гравців — ${esc(team.name)}</summary>
@@ -3477,10 +3485,9 @@ function renderPlayerStatsBlock(match,side,opts){
       <div class="pstat-row pstat-grid-head"><span>Поз.</span><span>Ім'я</span><span title="Хвилини">ХВ</span><span>AVG</span><span>GLS</span><span>AST</span><span>🟨</span><span>🟥</span><span>CS</span><span></span></div>
       <div class="pstat-rows" id="pstatRows_${match.id}_${side}">${initialRows}</div>
       <div class="pstat-add">
-        <select class="pstat-select-existing">
+        <select class="pstat-select-existing" ${arr.length?"":`data-lazy="${lazyKey}"`}>
           <option value="">— обрати футболіста —</option>
-          ${hints.length?`<optgroup label="Нещодавно грав(ла) за ${esc(team.name)}">${hints.map(fid=>{const f=getFootballer(fid);return `<option value="${fid}">${esc(f.name)} (${esc(f.pos)})</option>`;}).join("")}</optgroup>`:""}
-          ${others.length?`<optgroup label="Усі футболісти">${others.map(f=>`<option value="${f.id}">${esc(f.name)} (${esc(f.pos)})</option>`).join("")}</optgroup>`:""}
+          ${arr.length?optionsHtml():""}
         </select>
         <button type="button" class="btn btn-small" data-action="pstat-add-existing" data-match="${match.id}" data-side="${side}" data-context="${opts.context}" ${opts.roundNumber!=null?`data-round="${opts.roundNumber}"`:""} ${opts.groupKey?`data-group="${escAttr(opts.groupKey)}"`:""}>Додати</button>
         <span class="muted small">або нове ім'я:</span>
@@ -3501,6 +3508,15 @@ function renderPlayerStatsBlock(match,side,opts){
     </div>
   </details>`;
 }
+const PSTAT_LAZY_OPTIONS=new Map();
+function pstatFillLazy(scope){
+  (scope||document).querySelectorAll("select.pstat-select-existing[data-lazy]").forEach(sel=>{
+    const make=PSTAT_LAZY_OPTIONS.get(sel.dataset.lazy); sel.removeAttribute("data-lazy");
+    if(make) sel.insertAdjacentHTML("beforeend",make());
+  });
+}
+document.addEventListener("toggle",e=>{ const d=e.target; if(d&&d.matches&&d.matches("details.pstat-details")&&d.open) pstatFillLazy(d); },true);
+document.addEventListener("focusin",e=>{ const t=e.target; if(t&&t.matches&&t.matches("select.pstat-select-existing[data-lazy]")) pstatFillLazy(t.closest(".pstat-wrap")); },true);
 function renderPlayerStatsPanel(match,opts){ return `<div class="pstat-panel">${renderPlayerStatsBlock(match,1,opts)}${renderPlayerStatsBlock(match,2,opts)}</div>`; }
 function wireRemoveButtons(scope){ scope.querySelectorAll(".pstat-remove").forEach(btn=>{btn.onclick=()=>btn.closest(".pstat-row")?.remove();}); }
 function addPstatRowChecked(el,fid){
