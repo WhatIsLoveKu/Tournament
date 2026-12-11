@@ -93,6 +93,13 @@
     return out;
   }
 
+  /* Новий пристрій: базу з GitHub ще не отримували, а локально — жодного зіграного матчу (порожня база,
+     створена при першому відкритті). Такі «зміни» нема чого берегти — можна сміливо отримувати. */
+  function freshDevice() {
+    if (state().sha) return false;
+    try { return !/"status":"complete"/.test(JSON.stringify(app.database && app.database.tournaments || [])); } catch (e) { return false; }
+  }
+
   /* ---------------------------------------------------------------- дії */
   let busy = false;
   async function guard(fn) {
@@ -108,7 +115,7 @@
     const meta = await remoteMeta();
     if (!meta) throw new Error("На GitHub ще немає бази цієї гри — натисни «⬆ Надіслати», щоб створити її.");
     const st = state();
-    if (!opts.auto && st.dirty) {
+    if (!opts.auto && st.dirty && !freshDevice()) {
       if (!confirm("На цьому ПК є зміни, які ще НЕ надіслано на GitHub.\n\n«Отримати» замінить їх версією з GitHub. " +
         "Перед цим буде завантажено резервну копію вашої бази (JSON).\n\nПродовжити?")) return false;
       try { exportDatabase(); } catch (e) { /* без резервної копії — користувач уже погодився */ }
@@ -166,7 +173,7 @@
     const st = setState({ remoteSha: meta ? meta.sha : "", checkedAt: new Date().toISOString() });
     if (!meta) { if (!silent) toast("На GitHub ще немає бази цієї гри — можна «⬆ Надіслати».", "info"); return; }
     const newer = meta.sha !== st.sha;
-    if (newer && !st.dirty && cfg().autoPull && silent) return pull({ auto: true });
+    if (newer && (!st.dirty || freshDevice()) && cfg().autoPull && silent) return pull({ auto: true });
     if (!silent) toast(newer ? (st.dirty ? "⚠ На GitHub новіша версія, а тут є ненадіслані зміни — див. Налаштування → GitHub." :
       "На GitHub новіша версія — натисни «⬇ Отримати».") : st.dirty ? "Є зміни, які ще не надіслано на GitHub." : "✓ База збігається з GitHub.", newer && st.dirty ? "error" : "info");
     else if (newer) toast("☁ На GitHub новіша версія бази — Налаштування → GitHub → «⬇ Отримати».", "info");
@@ -259,12 +266,14 @@
   });
 
   /* ---------------------------------------------------------------- підключення до Конструктора */
-  let quiet = false;
+  let quiet = false, booted = false;
+  setTimeout(() => { booted = true; }, 4000);
   const origPersist = window.persist;
   if (typeof origPersist === "function") {
     window.persist = async function () {
       const r = await origPersist.apply(this, arguments);
-      if (!quiet && !app.sandbox && configured() && !state().dirty) setState({ dirty: true });
+      // перше збереження під час завантаження сторінки (нова порожня база) — не зміна користувача
+      if (booted && !quiet && !app.sandbox && configured() && !state().dirty) setState({ dirty: true });
       return r;
     };
   }
