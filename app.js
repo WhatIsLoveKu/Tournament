@@ -4833,10 +4833,23 @@ function openTournamentTeamSelector(name,season,format="swiss",opts={} ){
   /* Клубний турнір: автоматично обираємо клуби з «Топ-64 клубів» (за зірками з гри, за порядком рейтингу); якщо їх менше, ніж потрібно, —
      добираємо решту клубів за назвою. */
   const TOP64_CLUBS=["VfB Stuttgart","Arsenal","FC Barcelona","Brighton & Hove Albion","Liverpool","Inter","Real Madrid CF","Atlético Madrid","RCD Mallorca","FC Bayern München","Manchester City","VfL Wolfsburg","Chelsea","Real Betis Balompié","Real Sociedad","Al Hilal","Borussia Dortmund","Olympique Lyonnais","Roma","AS Saint-Étienne","Fiorentina","Аль Наср","Lazio","Guangzhou","Torino","Piemonte Calcio","Newcastle United","Fenerbahçe SK","Galatasaray SK","Napoli","Atalanta","AEK Athens","RB Leipzig","Girona FC","Milan","Paris Saint-Germain","RC Celta","Tottenham Hotspur","SL Benfica","Fulham","Sevilla FC","AFC Bournemouth","Aston Villa","LA Galaxy","Villarreal CF","1. FSV Mainz 05","Athletic Club de Bilbao","Olympique de Marseille","Crystal Palace","Nottingham Forest","Leeds United","Everton","Sporting CP","Stade Rennais FC","Manchester United","Tigres","SD Eibar","Брюге","Bayer 04 Leverkusen","Valencia CF","CA Osasuna","Paris FC","Brentford","FC Porto"];
+  /* FC 26: свій «Топ-64 клубів» (склад Squads20260809005359619, назви як у грі). Клуби, яких ще немає в базі, додаються автоматично. */
+  const TOP64_CLUBS_FC26=["Paris Saint-Germain", "Real Madrid", "Bayern München", "Liverpool", "FC Barcelona", "Arsenal", "Manchester City", "Lombardia FC", "Chelsea", "Napoli", "Atlético de Madrid", "Borussia Dortmund", "Milano FC", "Aston Villa", "Al Hilal", "Manchester United", "Newcastle United", "Juventus", "Tottenham Hotspur", "Athletic Club de Bilbao", "Roma", "Bayer 04 Leverkusen", "RB Leipzig", "Galatasaray", "Olympique de Marseille", "Inter Miami", "Crystal Palace", "Sporting CP", "Nottingham Forest", "Bergamo Calcio", "Fenerbahçe", "Villarreal CF", "Real Betis Balompié", "Everton", "FC Porto", "Benfica", "Brighton & Hove Albion", "Al Nassr", "VfB Stuttgart", "Sunderland", "Eintracht Frankfurt", "Latium", "Fulham", "AFC Bournemouth", "Real Sociedad", "Brentford", "Olympique Lyonnais", "AS Monaco", "CA Osasuna", "Rayo Vallecano", "West Ham United", "Club Brugge", "RC Lens", "Boca Juniors", "Paris FC", "PSV", "TSG 1899 Hoffenheim", "RC Celta de Vigo", "Girona FC", "Como", "Fiorentina", "Olympiacos", "LOSC Lille", "Bologna"];
+  const isFc26=window.GAME&&window.GAME.key==="fc26";
+  if(isFc26&&ttype==="club"){
+    const have=new Set(app.database.teams.map(t=>t.name.trim().toLowerCase()));
+    const missing=TOP64_CLUBS_FC26.filter(n=>!have.has(n.toLowerCase()));
+    if(missing.length){
+      missing.forEach(n=>{const team={id:uid("team"),name:n,seed:app.database.teams.length+1,eligible:true};app.database.teams.push(team);eligible.push(team);});
+      eligible.sort(teamNameCompare);
+      persist();
+    }
+  }
+  const topList=isFc26?TOP64_CLUBS_FC26:TOP64_CLUBS;
   let ordered;
   if(ttype==="national") ordered=eligible.slice().sort((a,b)=>(a.nationalRank||999)-(b.nationalRank||999)||(b.stars||0)-(a.stars||0));
   else{
-    const rank=new Map(TOP64_CLUBS.map((n,i)=>[n.toLowerCase(),i]));
+    const rank=new Map(topList.map((n,i)=>[n.toLowerCase(),i]));
     const top=eligible.filter(t=>rank.has(t.name.trim().toLowerCase())).sort((a,b)=>rank.get(a.name.trim().toLowerCase())-rank.get(b.name.trim().toLowerCase()));
     const topIds=new Set(top.map(t=>t.id));
     ordered=top.concat(eligible.filter(t=>!topIds.has(t.id)));
