@@ -9,15 +9,31 @@
    Немає фото → кружечок з ініціалами. */
 (function(){
   // поза папкою гри (EA app синхронізує settings/ з хмарою перед запуском FIFA): Documents/FIFA 20 — дані/
-  const BASE=`../../../${(window.GAME&&GAME.mediaDir)||"FIFA 20 — дані"}/Фото гравців/`;
-  let ids=new Set();
+  // На сайті (GitHub Pages) — стиснені копії з репозиторію: media/<гра>/photos|crests/<id>.webp (media_pack.py).
+  const REMOTE=/github\.io$/i.test(location.hostname);
+  const GKEY=(window.GAME&&GAME.key)||"fifa20";
+  const EXT=REMOTE?".webp":".png";
+  const MDIR=g=>(window.GAMES&&GAMES[g]&&GAMES[g].mediaDir)||(g==="fc26"?"FC 26 — дані":"FIFA 20 — дані");
+  const dirOf=(g,kind)=>REMOTE?`media/${g}/${kind}/`:`../../../${MDIR(g)}/${kind==="photos"?"Фото гравців":"Герби"}/`;
+  // гра + запасна FIFA 20 (у FC 26 поки мало фото й немає гербів; FIFA ID гравців і клубів спільні)
+  const SRCS=GKEY==="fifa20"?["fifa20"]:[GKEY,"fifa20"];
+  const BASE=dirOf(GKEY,"photos");
+  let ids=new Set(), photoBase=new Map();          // id -> папка, де є фото
 
-  function loadIndex(cb){
+  function loadScript(url,cb){
     const s=document.createElement("script");
-    s.src=encodeURI(BASE+"index.js")+"?t="+Date.now();
-    s.onload=()=>{ ids=new Set((window.FIFA_PHOTOS||[]).map(String)); cb(); };
-    s.onerror=()=>cb();               // папки/індексу немає — лише ініціали
+    s.src=encodeURI(url)+"?t="+Date.now();
+    s.onload=()=>cb(true); s.onerror=()=>cb(false);
     document.head.appendChild(s);
+  }
+  function loadIndex(cb){
+    const map=new Map(); let i=0;
+    const next=()=>{
+      if(i>=SRCS.length){ photoBase=map; ids=new Set(map.keys()); return cb(); }
+      const dir=dirOf(SRCS[i++],"photos"); window.FIFA_PHOTOS=null;
+      loadScript(dir+"index.js",ok=>{ if(ok) (window.FIFA_PHOTOS||[]).forEach(x=>{ x=String(x); if(!map.has(x)) map.set(x,dir); }); next(); });
+    };
+    next();                                         // папки/індексу немає — лише ініціали
   }
 
   const fb=id=>{ try{ return typeof getFootballer==="function"?getFootballer(id):null; }catch(e){ return null; } };
@@ -40,7 +56,7 @@
     if(fid&&ids.has(fid)){
       const img=document.createElement("img");
       img.alt=""; img.decoding="async";
-      img.src=encodeURI(BASE+fid+".png");
+      img.src=encodeURI((photoBase.get(fid)||BASE)+fid+EXT);
       img.onerror=()=>{ img.remove(); ini(); };
       el.appendChild(img);
     } else ini();
@@ -110,8 +126,8 @@
   }
 
   /* ---------- герби клубів / прапори збірних ---------- */
-  const CBASE=`../../../${(window.GAME&&GAME.mediaDir)||"FIFA 20 — дані"}/Герби/`;
-  let crestIds=new Set(), crestNames={};
+  const CBASE=dirOf(GKEY,"crests");
+  let crestIds=new Set(), crestNames={}, crestBase=new Map();   // teamid -> папка з гербом
   const STOP=new Set("fc cf sk jk afc sc ac cfp sv ssc as rc cd ud club de calcio fk nk bk if ff sl tsg vfb vfl 1 the".split(" "));
   const norm=s=>String(s||"").normalize("NFD").replace(/\p{Mn}/gu,"").toLowerCase().replace(/[^0-9a-zа-яіїєґё]+/g," ").trim();
   const soft=s=>norm(s).split(" ").filter(w=>w&&!STOP.has(w)).join(" ");
@@ -122,20 +138,27 @@
   }
   function crestHtml(name){
     const t=crestTid(name);
-    return t?`<img class="crest" src="${encodeURI(CBASE+t+".png")}" alt="" onerror="this.remove()">`:"";
+    return t?`<img class="crest" src="${encodeURI((crestBase.get(t)||CBASE)+t+EXT)}" alt="" onerror="this.remove()">`:"";
   }
   function crestEl(name){
     const t=crestTid(name); if(!t) return null;
     const img=document.createElement("img");
-    img.className="crest"; img.alt=""; img.src=encodeURI(CBASE+t+".png"); img.onerror=()=>img.remove();
+    img.className="crest"; img.alt=""; img.src=encodeURI((crestBase.get(t)||CBASE)+t+EXT); img.onerror=()=>img.remove();
     return img;
   }
   function loadCrests(cb){
-    const s=document.createElement("script");
-    s.src=encodeURI(CBASE+"index.js")+"?t="+Date.now();
-    s.onload=()=>{ const c=window.FIFA_CRESTS||{}; crestIds=new Set((c.ids||[]).map(String)); crestNames=c.names||{}; cb(); };
-    s.onerror=()=>cb();
-    document.head.appendChild(s);
+    const base=new Map(), names={}; let i=0;
+    const next=()=>{
+      if(i>=SRCS.length){ crestBase=base; crestIds=new Set(base.keys()); crestNames=names; return cb(); }
+      const dir=dirOf(SRCS[i++],"crests"); window.FIFA_CRESTS=null;
+      loadScript(dir+"index.js",ok=>{
+        const c=ok&&window.FIFA_CRESTS||{};
+        (c.ids||[]).forEach(x=>{ x=String(x); if(!base.has(x)) base.set(x,dir); });
+        Object.entries(c.names||{}).forEach(([k,v])=>{ if(!(k in names)) names[k]=v; });
+        next();
+      });
+    };
+    next();
   }
   // назви команд у матчах / групах / сітці / таблицях проходять через teamNameWithAvatar — додаємо герб на початок
   function wrapTeamName(){
