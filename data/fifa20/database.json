@@ -1,6 +1,6 @@
 {
  "version": 2,
- "activeTournamentId": "t_1hkbivj86vf",
+ "activeTournamentId": "t_jdmq6rhdwdh",
  "teams": [
   {
    "id": "team_gtm6ij8xo96",
@@ -1238,7 +1238,7 @@
    "format": "swiss",
    "teamType": "club",
    "createdAt": "2026-12-09T10:24:14.885Z",
-   "updatedAt": "2026-12-11T13:38:32.179Z",
+   "updatedAt": "2026-12-11T14:07:43.778Z",
    "status": "active",
    "activeRound": 1,
    "teams": [
@@ -1402,10 +1402,12 @@
      "id": "team_xp6afg7xo96",
      "name": "Bayer 04 Leverkusen",
      "seed": 13,
-     "wins": 0,
+     "wins": 1,
      "losses": 0,
      "status": "active",
-     "matchIds": [],
+     "matchIds": [
+      "m_fytrmc5c1sa"
+     ],
      "playoffMatchIds": [],
      "eligible": true,
      "group": null,
@@ -1429,9 +1431,11 @@
      "name": "Brentford",
      "seed": 15,
      "wins": 0,
-     "losses": 0,
+     "losses": 1,
      "status": "active",
-     "matchIds": [],
+     "matchIds": [
+      "m_fytrmc5c1sa"
+     ],
      "playoffMatchIds": [],
      "eligible": true,
      "group": null,
@@ -2097,19 +2101,20 @@
        "basket": "0-0",
        "team1": "team_xp6afg7xo96",
        "team2": "team_kalj8m4hxp4",
-       "winner": null,
-       "score1": null,
-       "score2": null,
+       "winner": "team_xp6afg7xo96",
+       "score1": 1,
+       "score2": 0,
        "pen1": null,
        "pen2": null,
        "yellow1": 0,
        "red1": 0,
        "yellow2": 0,
        "red2": 0,
-       "status": "pending",
+       "status": "complete",
        "createdAt": "2026-12-09T16:54:43.210Z",
        "playerStats1": [],
-       "playerStats2": []
+       "playerStats2": [],
+       "completedAt": "2026-12-11T14:07:43.778Z"
       },
       {
        "id": "m_xvwawzac1sa",
@@ -2861,7 +2866,7 @@
    "format": "groups",
    "teamType": "national",
    "createdAt": "2026-11-18T22:06:33.675Z",
-   "updatedAt": "2026-12-11T13:38:50.681Z",
+   "updatedAt": "2026-12-11T14:07:00.299Z",
    "status": "active",
    "activeRound": 1,
    "teams": [
