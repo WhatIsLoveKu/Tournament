@@ -1074,7 +1074,7 @@
    "format": "swiss",
    "teamType": "club",
    "createdAt": "2026-12-11T17:57:34.139Z",
-   "updatedAt": "2026-12-11T18:10:11.342Z",
+   "updatedAt": "2026-12-11T19:14:51.712Z",
    "status": "active",
    "activeRound": 1,
    "teams": [
@@ -2598,7 +2598,39 @@
  "challenges": {
   "custom": [],
   "overrides": {},
-  "log": {},
+  "log": {
+   "player_szmjp29lq89": {
+    "b01": [
+     {
+      "id": "cl_2krt5o97qlw",
+      "at": "2026-12-11T19:14:40.628Z",
+      "tid": "t_pw30iyagksb",
+      "mid": null,
+      "d": 1
+     }
+    ]
+   },
+   "player_epjubjplysl": {
+    "b01": [
+     {
+      "id": "cl_ekrmtjz7tz4",
+      "at": "2026-12-11T19:14:44.992Z",
+      "tid": "t_pw30iyagksb",
+      "mid": null,
+      "d": 1
+     }
+    ],
+    "b08": [
+     {
+      "id": "cl_j7eu00v7z5s",
+      "at": "2026-12-11T19:14:51.712Z",
+      "tid": "t_pw30iyagksb",
+      "mid": null,
+      "d": 1
+     }
+    ]
+   }
+  },
   "unlocked": {},
   "baselineAt": "2026-12-11T12:36:55.156Z"
  }
