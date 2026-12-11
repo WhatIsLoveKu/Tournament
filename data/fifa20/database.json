@@ -1238,7 +1238,7 @@
    "format": "swiss",
    "teamType": "club",
    "createdAt": "2026-12-09T10:24:14.885Z",
-   "updatedAt": "2026-12-11T15:05:53.572Z",
+   "updatedAt": "2026-12-11T17:18:58.328Z",
    "status": "active",
    "activeRound": 1,
    "teams": [
@@ -1266,7 +1266,7 @@
      "playoffMatchIds": [],
      "eligible": true,
      "group": null,
-     "player": "player_52cfqmwqt5a"
+     "player": null
     },
     {
      "id": "team_3jx01a0xo96",
@@ -1452,7 +1452,7 @@
      "playoffMatchIds": [],
      "eligible": true,
      "group": null,
-     "player": "player_oeniw1eqwnq"
+     "player": null
     },
     {
      "id": "team_c1xpxsy4558",
@@ -1491,7 +1491,7 @@
      "playoffMatchIds": [],
      "eligible": true,
      "group": null,
-     "player": "player_oeniw1eqwnq"
+     "player": null
     },
     {
      "id": "team_7x42l3axo96",
@@ -1504,7 +1504,7 @@
      "playoffMatchIds": [],
      "eligible": true,
      "group": null,
-     "player": "player_oeniw1eqwnq"
+     "player": null
     },
     {
      "id": "team_b61j8alxo96",
@@ -1530,7 +1530,7 @@
      "playoffMatchIds": [],
      "eligible": true,
      "group": null,
-     "player": "player_oeniw1eqwnq"
+     "player": null
     },
     {
      "id": "team_qnryie8xo96",
@@ -1543,7 +1543,7 @@
      "playoffMatchIds": [],
      "eligible": true,
      "group": null,
-     "player": "player_oeniw1eqwnq"
+     "player": null
     },
     {
      "id": "team_mg1hfokxo96",
@@ -1610,7 +1610,7 @@
      "playoffMatchIds": [],
      "eligible": true,
      "group": null,
-     "player": "player_52cfqmwqt5a"
+     "player": null
     },
     {
      "id": "team_es2n24t1ngk",
@@ -1701,7 +1701,7 @@
      "playoffMatchIds": [],
      "eligible": true,
      "group": null,
-     "player": "player_52cfqmwqt5a"
+     "player": null
     },
     {
      "id": "team_uxb2i6xhxp4",
@@ -1740,7 +1740,7 @@
      "playoffMatchIds": [],
      "eligible": true,
      "group": null,
-     "player": "player_oeniw1eqwnq"
+     "player": null
     },
     {
      "id": "team_nnhd247hxp4",
@@ -1820,7 +1820,7 @@
      "playoffMatchIds": [],
      "eligible": true,
      "group": null,
-     "player": "player_52cfqmwqt5a"
+     "player": null
     },
     {
      "id": "team_6ex5sagxo96",
@@ -1846,7 +1846,7 @@
      "playoffMatchIds": [],
      "eligible": true,
      "group": null,
-     "player": "player_52cfqmwqt5a"
+     "player": null
     },
     {
      "id": "team_k01skcq5ua3",
@@ -2041,7 +2041,7 @@
      "playoffMatchIds": [],
      "eligible": true,
      "group": null,
-     "player": "player_52cfqmwqt5a"
+     "player": null
     },
     {
      "id": "team_u5n19lohxp4",
@@ -2183,69 +2183,8 @@
      }
     ],
     "excluded": [],
-    "assigned": {
-     "team_519rsmif67q": {
-      "mid": "player_52cfqmwqt5a",
-      "slot": 1,
-      "stars": 4
-     },
-     "team_y3d5dryxo96": {
-      "mid": "player_52cfqmwqt5a",
-      "slot": 2,
-      "stars": 4.5
-     },
-     "team_ypsrmtghxp4": {
-      "mid": "player_52cfqmwqt5a",
-      "slot": 3,
-      "stars": 4.5
-     },
-     "team_6sonsawhxp4": {
-      "mid": "player_52cfqmwqt5a",
-      "slot": 4,
-      "stars": 4.5
-     },
-     "team_ssvu2rlhxp4": {
-      "mid": "player_52cfqmwqt5a",
-      "slot": 5,
-      "stars": 4.5
-     },
-     "team_zfeb347xo96": {
-      "mid": "player_52cfqmwqt5a",
-      "slot": 6,
-      "stars": 4.5
-     },
-     "team_3nuwy7ghxp4": {
-      "mid": "player_oeniw1eqwnq",
-      "slot": 1,
-      "stars": 4
-     },
-     "team_jddk4hhhxp4": {
-      "mid": "player_oeniw1eqwnq",
-      "slot": 2,
-      "stars": 4.5
-     },
-     "team_wxq2fgyxo96": {
-      "mid": "player_oeniw1eqwnq",
-      "slot": 3,
-      "stars": 5
-     },
-     "team_qnryie8xo96": {
-      "mid": "player_oeniw1eqwnq",
-      "slot": 4,
-      "stars": 4
-     },
-     "team_q6r16jdhxp4": {
-      "mid": "player_oeniw1eqwnq",
-      "slot": 5,
-      "stars": 4.5
-     },
-     "team_7x42l3axo96": {
-      "mid": "player_oeniw1eqwnq",
-      "slot": 6,
-      "stars": 4
-     }
-    },
-    "drawnAt": "2026-12-09T16:50:44.989Z"
+    "assigned": {},
+    "drawnAt": null
    },
    "groupStats": {}
   }
@@ -16280,98 +16219,7 @@
     ]
    }
   },
-  "unlocked": {
-   "player_52cfqmwqt5a|b28|m:t_svwvsn57ovl:-": {
-    "at": "2026-10-13T19:25:20.458Z",
-    "tid": "t_svwvsn57ovl",
-    "mid": null
-   },
-   "player_oeniw1eqwnq|b29|m:t_svwvsn57ovl:-": {
-    "at": "2026-10-13T20:05:05.934Z",
-    "tid": "t_svwvsn57ovl",
-    "mid": null
-   },
-   "player_oeniw1eqwnq|b28|m:t_svwvsn57ovl:-": {
-    "at": "2026-10-13T20:27:52.587Z",
-    "tid": "t_svwvsn57ovl",
-    "mid": null
-   },
-   "player_oeniw1eqwnq|b21|m:t_svwvsn57ovl:-": {
-    "at": "2026-10-17T09:48:52.521Z",
-    "tid": "t_svwvsn57ovl",
-    "mid": null
-   },
-   "player_oeniw1eqwnq|b47|m:t_svwvsn57ovl:-": {
-    "at": "2026-10-17T09:49:32.302Z",
-    "tid": "t_svwvsn57ovl",
-    "mid": null
-   },
-   "player_oeniw1eqwnq|b23|m:t_svwvsn57ovl:-": {
-    "at": "2026-10-17T21:40:09.503Z",
-    "tid": "t_svwvsn57ovl",
-    "mid": null
-   },
-   "player_52cfqmwqt5a|b21|m:t_svwvsn57ovl:-": {
-    "at": "2026-10-17T21:40:49.346Z",
-    "tid": "t_svwvsn57ovl",
-    "mid": null
-   },
-   "player_52cfqmwqt5a|b29|m:t_svwvsn57ovl:-": {
-    "at": "2026-10-19T20:57:38.919Z",
-    "tid": "t_svwvsn57ovl",
-    "mid": null
-   },
-   "player_52cfqmwqt5a|b31|m:t_svwvsn57ovl:-": {
-    "at": "2026-10-19T20:57:44.080Z",
-    "tid": "t_svwvsn57ovl",
-    "mid": null
-   },
-   "player_oeniw1eqwnq|b43|m:t_svwvsn57ovl:-": {
-    "at": "2026-11-13T20:04:34.970Z",
-    "tid": "t_svwvsn57ovl",
-    "mid": null
-   },
-   "player_52cfqmwqt5a|b43|m:t_svwvsn57ovl:-": {
-    "at": "2026-11-14T16:35:11.262Z",
-    "tid": "t_svwvsn57ovl",
-    "mid": null
-   },
-   "player_52cfqmwqt5a|b22|m:t_svwvsn57ovl:-": {
-    "at": "2026-11-17T12:58:25.120Z",
-    "tid": "t_svwvsn57ovl",
-    "mid": null
-   },
-   "player_52cfqmwqt5a|b47|m:t_svwvsn57ovl:-": {
-    "at": "2026-11-17T12:59:18.199Z",
-    "tid": "t_svwvsn57ovl",
-    "mid": null
-   },
-   "player_oeniw1eqwnq|b31|m:t_svwvsn57ovl:-": {
-    "at": "2026-11-17T17:41:08.028Z",
-    "tid": "t_svwvsn57ovl",
-    "mid": null
-   },
-   "player_52cfqmwqt5a|b23|m:t_svwvsn57ovl:-": {
-    "at": "2026-11-18T17:44:21.019Z",
-    "tid": "t_svwvsn57ovl",
-    "mid": null
-   },
-   "player_52cfqmwqt5a|b50|m:t_1hkbivj86vf:-": {
-    "at": "2026-11-20T20:48:32.916Z",
-    "tid": "t_1hkbivj86vf",
-    "mid": null
-   },
-   "player_oeniw1eqwnq|b52|m:t_1hkbivj86vf:-": {
-    "at": "2026-11-22T19:17:44.694Z",
-    "tid": "t_1hkbivj86vf",
-    "mid": null
-   },
-   "player_oeniw1eqwnq|b22|m:t_1hkbivj86vf:-": {
-    "at": "2026-12-08T19:52:49.104Z",
-    "tid": "t_1hkbivj86vf",
-    "mid": null
-   }
-  },
+  "unlocked": {},
   "baselineAt": "2026-10-03T17:35:35.039Z"
  }
 }
