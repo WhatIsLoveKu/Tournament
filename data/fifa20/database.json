@@ -1074,7 +1074,7 @@
    "format": "swiss",
    "teamType": "club",
    "createdAt": "2026-12-11T17:57:34.139Z",
-   "updatedAt": "2026-12-11T18:05:32.313Z",
+   "updatedAt": "2026-12-11T18:09:12.263Z",
    "status": "active",
    "activeRound": 1,
    "teams": [
@@ -1089,7 +1089,7 @@
      "playoffMatchIds": [],
      "eligible": true,
      "group": null,
-     "player": null
+     "player": "player_szmjp29lq89"
     },
     {
      "id": "team_9ciy8wdaq5u",
@@ -1206,7 +1206,7 @@
      "playoffMatchIds": [],
      "eligible": true,
      "group": null,
-     "player": null
+     "player": "player_epjubjplysl"
     },
     {
      "id": "team_ghl009iaq5u",
@@ -1258,7 +1258,7 @@
      "playoffMatchIds": [],
      "eligible": true,
      "group": null,
-     "player": null
+     "player": "player_szmjp29lq89"
     },
     {
      "id": "team_sho733xaq5u",
@@ -1336,7 +1336,7 @@
      "playoffMatchIds": [],
      "eligible": true,
      "group": null,
-     "player": null
+     "player": "player_epjubjplysl"
     },
     {
      "id": "team_9smjdduaq5u",
@@ -1349,7 +1349,7 @@
      "playoffMatchIds": [],
      "eligible": true,
      "group": null,
-     "player": null
+     "player": "player_epjubjplysl"
     },
     {
      "id": "team_01m7xpqaq5u",
@@ -1388,7 +1388,7 @@
      "playoffMatchIds": [],
      "eligible": true,
      "group": null,
-     "player": null
+     "player": "player_szmjp29lq89"
     },
     {
      "id": "team_9sv2eslaq5u",
@@ -1414,7 +1414,7 @@
      "playoffMatchIds": [],
      "eligible": true,
      "group": null,
-     "player": null
+     "player": "player_epjubjplysl"
     },
     {
      "id": "team_jtsl84zaq5u",
@@ -1479,7 +1479,7 @@
      "playoffMatchIds": [],
      "eligible": true,
      "group": null,
-     "player": null
+     "player": "player_szmjp29lq89"
     },
     {
      "id": "team_ybxbm5xaq5u",
@@ -1505,7 +1505,7 @@
      "playoffMatchIds": [],
      "eligible": true,
      "group": null,
-     "player": null
+     "player": "player_szmjp29lq89"
     },
     {
      "id": "team_df25ri0aq5u",
@@ -1674,7 +1674,7 @@
      "playoffMatchIds": [],
      "eligible": true,
      "group": null,
-     "player": null
+     "player": "player_epjubjplysl"
     },
     {
      "id": "team_6lwpj1faq5u",
@@ -1739,7 +1739,7 @@
      "playoffMatchIds": [],
      "eligible": true,
      "group": null,
-     "player": null
+     "player": "player_szmjp29lq89"
     },
     {
      "id": "team_3eajqjoaq5u",
@@ -1791,7 +1791,7 @@
      "playoffMatchIds": [],
      "eligible": true,
      "group": null,
-     "player": null
+     "player": "player_epjubjplysl"
     },
     {
      "id": "team_cdf230jaq5u",
@@ -1979,7 +1979,72 @@
     "ulPos17_48": 2,
     "ulPrelimWin": 1
    },
-   "groupStats": {}
+   "groupStats": {},
+   "clubDraw": {
+    "assigned": {
+     "team_pxd9dyvgh4x": {
+      "mid": "player_szmjp29lq89",
+      "slot": 1,
+      "stars": 5
+     },
+     "team_hwswebnaq5u": {
+      "mid": "player_szmjp29lq89",
+      "slot": 2,
+      "stars": 4.5
+     },
+     "team_vcg8kzaaq5u": {
+      "mid": "player_szmjp29lq89",
+      "slot": 3,
+      "stars": 4
+     },
+     "team_chkbw5xaq5u": {
+      "mid": "player_szmjp29lq89",
+      "slot": 4,
+      "stars": 4
+     },
+     "team_1zfkse4gh4x": {
+      "mid": "player_szmjp29lq89",
+      "slot": 5,
+      "stars": 4.5
+     },
+     "team_pf3dbw7aq5u": {
+      "mid": "player_szmjp29lq89",
+      "slot": 6,
+      "stars": 4.5
+     },
+     "team_vohmfvdaq5u": {
+      "mid": "player_epjubjplysl",
+      "slot": 1,
+      "stars": 5
+     },
+     "team_zij0g7caq5u": {
+      "mid": "player_epjubjplysl",
+      "slot": 2,
+      "stars": 4.5
+     },
+     "team_clinaaraq5u": {
+      "mid": "player_epjubjplysl",
+      "slot": 3,
+      "stars": 4
+     },
+     "team_9n321vyaq5u": {
+      "mid": "player_epjubjplysl",
+      "slot": 4,
+      "stars": 5
+     },
+     "team_9smjdduaq5u": {
+      "mid": "player_epjubjplysl",
+      "slot": 5,
+      "stars": 4
+     },
+     "team_g54scydaq5u": {
+      "mid": "player_epjubjplysl",
+      "slot": 6,
+      "stars": 4.5
+     }
+    },
+    "drawnAt": "2026-12-11T18:09:12.263Z"
+   }
   }
  ],
  "settings": {
