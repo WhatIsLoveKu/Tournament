@@ -18,7 +18,7 @@
     if (!m) return { owner: "", repo: "" };
     return { owner: m[1], repo: (location.pathname.split("/").filter(Boolean)[0] || "") };
   }
-  const cfg = () => { const g = guessRepo(); const c = load(CFG_KEY, { owner: g.owner, repo: g.repo, branch: "main", token: "", autoPull: true }); return c; };
+  const cfg = () => { const g = guessRepo(); const c = load(CFG_KEY, { owner: g.owner, repo: g.repo, branch: "main", token: "", autoPull: true, autoPush: true }); return c; };
   const state = () => load(ST_KEY, { sha: "", dirty: false, pulledAt: "", pushedAt: "", remoteSha: "", checkedAt: "" });
   const setState = (patch) => { const s = { ...state(), ...patch }; save(ST_KEY, s); paintBadge(); return s; };
   const filePath = () => `data/${(window.GAME && GAME.dataDir) || "fifa20"}/database.json`;
@@ -134,15 +134,19 @@
     return true;
   }
 
-  async function push() {
+  async function push(opts = {}) {
     const c = cfg();
     if (!configured(c)) throw new Error("Спершу вкажи репозиторій GitHub (Налаштування → GitHub).");
-    if (!c.token) throw new Error("Для надсилання потрібен токен GitHub (Налаштування → GitHub).");
+    if (!c.token) { if (opts.auto) return false; throw new Error("Для надсилання потрібен токен GitHub (Налаштування → GitHub)."); }
     if (app.sandbox) throw new Error("У пісочниці синхронізація вимкнена.");
     const meta = await remoteMeta();
     const st = state();
     if (meta && meta.sha !== st.sha) {
       setState({ remoteSha: meta.sha });
+      if (opts.auto) {        // автонадсилання ніколи не перезаписує чужі зміни — лише попереджає
+        toast("⚠ Автонадсилання зупинено: на GitHub є новіша версія бази. Налаштування → ☁ GitHub → «⬇ Отримати» (ваші зміни спершу збережуться у файл JSON).", "error");
+        return false;
+      }
       if (!confirm("⚠ На GitHub є версія бази, якої на цьому ПК немає (хтось надіслав зміни після вашого останнього «Отримати»" +
         (st.sha ? "" : ", або на цьому ПК базу ще не отримували") + ").\n\nЯкщо надіслати зараз — ТІ зміни буде перезаписано вашими.\n" +
         "Безпечніше: «Скасувати», потім «⬇ Отримати» і повторити свої зміни.\n\nВсе одно перезаписати базу на GitHub?")) return false;
@@ -163,7 +167,7 @@
     }
     const sha = r.json && r.json.content && r.json.content.sha;
     setState({ sha, remoteSha: sha, dirty: false, pushedAt: new Date().toISOString() });
-    toast("⬆ Базу надіслано на GitHub", "success");
+    if (!opts.auto) toast("⬆ Базу надіслано на GitHub", "success");
     return true;
   }
 
@@ -179,6 +183,22 @@
     else if (newer) toast("☁ На GitHub новіша версія бази — Налаштування → GitHub → «⬇ Отримати».", "info");
   }
 
+  /* ---------------------------------------------------------------- автонадсилання */
+  const AUTO_DELAY = 10000;          // мс після останньої зміни — кілька змін поспіль ідуть одним комітом
+  let autoTimer = null;
+  function autoReady() {
+    const c = cfg(), st = state();
+    return c.autoPush && c.token && configured(c) && !app.sandbox && st.dirty && !(st.remoteSha && st.remoteSha !== st.sha);
+  }
+  function scheduleAutoPush(delay = AUTO_DELAY) {
+    clearTimeout(autoTimer);
+    if (!autoReady()) return;
+    autoTimer = setTimeout(() => {
+      if (busy) return scheduleAutoPush(3000);
+      if (autoReady()) guard(async () => { await push({ auto: true }); if (app.view === "settings") render(); });
+    }, delay);
+  }
+
   /* ---------------------------------------------------------------- позначка у верхній панелі */
   function paintBadge(text) {
     const el = document.getElementById("ghState");
@@ -189,7 +209,7 @@
     const [icon, title, cls] = text ? [text, "Зв'язок з GitHub…", ""] :
       newer && st.dirty ? ["☁ ⚠", "На GitHub новіша версія, а тут є ненадіслані зміни", "gh-warn"] :
       newer ? ["☁ ⬇", "На GitHub новіша версія — отримати", "gh-warn"] :
-      st.dirty ? ["☁ ●", "Є зміни, не надіслані на GitHub", "gh-dirty"] :
+      st.dirty ? ["☁ ●", autoReady() ? "Зміни буде автоматично надіслано на GitHub за кілька секунд" : "Є зміни, не надіслані на GitHub", "gh-dirty"] :
       st.sha ? ["☁ ✓", "База збігається з GitHub", "gh-ok"] : ["☁", "GitHub: базу ще не отримували", ""];
     el.textContent = icon;
     el.title = title;
@@ -228,6 +248,7 @@
         <div class="field"><label>Токен (лише для «Надіслати»)</label><input id="ghToken" type="password" value="${esc(c.token)}" placeholder="github_pat_…" autocomplete="off"></div>
       </div>
       <label class="check-row" style="margin-top:8px"><input type="checkbox" id="ghAuto" ${c.autoPull ? "checked" : ""}> Під час відкриття автоматично отримувати новішу базу, якщо на цьому ПК немає ненадісланих змін</label>
+      <label class="check-row" style="margin-top:4px"><input type="checkbox" id="ghAutoPush" ${c.autoPush ? "checked" : ""}> Автоматично надсилати зміни на GitHub (через ${AUTO_DELAY / 1000} с після останньої зміни; потрібен токен). Якщо на GitHub новіша версія — не надсилає, а попереджає</label>
       <div class="small muted" style="margin-top:6px">Токен зберігається лише в цьому браузері й нікуди, крім GitHub, не надсилається. Створити: GitHub → Settings → Developer settings →
       Fine-grained tokens → доступ лише до цього репозиторію, дозвіл <b>Contents: Read and write</b>.</div>
       <div class="actions" style="margin-top:10px">
@@ -243,7 +264,7 @@
   function saveCfg() {
     const v = (id) => (document.getElementById(id)?.value || "").trim();
     const c = { ...cfg(), owner: v("ghOwner"), repo: v("ghRepo").replace(/\.git$/i, ""), branch: v("ghBranch") || "main",
-      token: v("ghToken"), autoPull: !!document.getElementById("ghAuto")?.checked };
+      token: v("ghToken"), autoPull: !!document.getElementById("ghAuto")?.checked, autoPush: !!document.getElementById("ghAutoPush")?.checked };
     const m = c.owner.match(/github\.com\/([^/]+)\/([^/#?]+)/i);      // вставили повне посилання на репозиторій
     if (m) { c.owner = m[1]; c.repo = m[2].replace(/\.git$/i, ""); }
     save(CFG_KEY, c);
@@ -273,7 +294,10 @@
     window.persist = async function () {
       const r = await origPersist.apply(this, arguments);
       // перше збереження під час завантаження сторінки (нова порожня база) — не зміна користувача
-      if (booted && !quiet && !app.sandbox && configured() && !state().dirty) setState({ dirty: true });
+      if (booted && !quiet && !app.sandbox && configured()) {
+        if (!state().dirty) setState({ dirty: true });
+        scheduleAutoPush();
+      }
       return r;
     };
   }
@@ -294,6 +318,8 @@
     const tick = () => { if (!busy && document.visibilityState === "visible" && app.database) guard(() => check(true)); };
     setTimeout(tick, 2500);                     // після завантаження бази
     setInterval(tick, 5 * 60 * 1000);           // і раз на 5 хвилин, поки вкладка відкрита
+    document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") scheduleAutoPush(0); });
+    setTimeout(() => scheduleAutoPush(), 6000);  // зміни, не надіслані минулого разу
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
 
