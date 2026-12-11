@@ -582,43 +582,50 @@
    "id": "team_evd17b4aq5u",
    "name": "Paris Saint-Germain",
    "seed": 65,
-   "eligible": true
+   "eligible": true,
+   "stars": 5
   },
   {
    "id": "team_vohmfvdaq5u",
    "name": "Real Madrid",
    "seed": 66,
-   "eligible": true
+   "eligible": true,
+   "stars": 5
   },
   {
    "id": "team_7oym4ojaq5u",
    "name": "Bayern München",
    "seed": 67,
-   "eligible": true
+   "eligible": true,
+   "stars": 5
   },
   {
    "id": "team_1kotvziaq5u",
    "name": "Liverpool",
    "seed": 68,
-   "eligible": true
+   "eligible": true,
+   "stars": 5
   },
   {
    "id": "team_9n321vyaq5u",
    "name": "FC Barcelona",
    "seed": 69,
-   "eligible": true
+   "eligible": true,
+   "stars": 5
   },
   {
    "id": "team_dj9mgtxaq5u",
    "name": "Arsenal",
    "seed": 70,
-   "eligible": true
+   "eligible": true,
+   "stars": 5
   },
   {
    "id": "team_kcqaunaaq5u",
    "name": "Manchester City",
    "seed": 71,
-   "eligible": true
+   "eligible": true,
+   "stars": 5
   },
   {
    "id": "team_zoi9p4faq5u",
@@ -630,25 +637,29 @@
    "id": "team_g54scydaq5u",
    "name": "Chelsea",
    "seed": 73,
-   "eligible": true
+   "eligible": true,
+   "stars": 4.5
   },
   {
    "id": "team_xvyg6e9aq5u",
    "name": "Napoli",
    "seed": 74,
-   "eligible": true
+   "eligible": true,
+   "stars": 4.5
   },
   {
    "id": "team_zij0g7caq5u",
    "name": "Atlético de Madrid",
    "seed": 75,
-   "eligible": true
+   "eligible": true,
+   "stars": 4.5
   },
   {
    "id": "team_e58xf75aq5u",
    "name": "Borussia Dortmund",
    "seed": 76,
-   "eligible": true
+   "eligible": true,
+   "stars": 4.5
   },
   {
    "id": "team_d6tnhb3aq5u",
@@ -660,97 +671,113 @@
    "id": "team_qt86i8zaq5u",
    "name": "Aston Villa",
    "seed": 78,
-   "eligible": true
+   "eligible": true,
+   "stars": 4.5
   },
   {
    "id": "team_abykn67aq5u",
    "name": "Al Hilal",
    "seed": 79,
-   "eligible": true
+   "eligible": true,
+   "stars": 4.5
   },
   {
    "id": "team_k76xr0saq5u",
    "name": "Manchester United",
    "seed": 80,
-   "eligible": true
+   "eligible": true,
+   "stars": 4.5
   },
   {
    "id": "team_pjx4pk2aq5u",
    "name": "Newcastle United",
    "seed": 81,
-   "eligible": true
+   "eligible": true,
+   "stars": 4.5
   },
   {
    "id": "team_3zmiqr2aq5u",
    "name": "Juventus",
    "seed": 82,
-   "eligible": true
+   "eligible": true,
+   "stars": 4.5
   },
   {
    "id": "team_7r2s5smaq5u",
    "name": "Tottenham Hotspur",
    "seed": 83,
-   "eligible": true
+   "eligible": true,
+   "stars": 4.5
   },
   {
    "id": "team_3hiejxaaq5u",
    "name": "Athletic Club de Bilbao",
    "seed": 84,
-   "eligible": true
+   "eligible": true,
+   "stars": 4.5
   },
   {
    "id": "team_z92yhy7aq5u",
    "name": "Roma",
    "seed": 85,
-   "eligible": true
+   "eligible": true,
+   "stars": 4.5
   },
   {
    "id": "team_ghl009iaq5u",
    "name": "Bayer 04 Leverkusen",
    "seed": 86,
-   "eligible": true
+   "eligible": true,
+   "stars": 4.5
   },
   {
    "id": "team_pf3dbw7aq5u",
    "name": "RB Leipzig",
    "seed": 87,
-   "eligible": true
+   "eligible": true,
+   "stars": 4.5
   },
   {
    "id": "team_hwswebnaq5u",
    "name": "Galatasaray",
    "seed": 88,
-   "eligible": true
+   "eligible": true,
+   "stars": 4.5
   },
   {
    "id": "team_85fz9lfaq5u",
    "name": "Olympique de Marseille",
    "seed": 89,
-   "eligible": true
+   "eligible": true,
+   "stars": 4.5
   },
   {
    "id": "team_df25ri0aq5u",
    "name": "Inter Miami",
    "seed": 90,
-   "eligible": true
+   "eligible": true,
+   "stars": 4.5
   },
   {
    "id": "team_qmqp3bzaq5u",
    "name": "Crystal Palace",
    "seed": 91,
-   "eligible": true
+   "eligible": true,
+   "stars": 4.5
   },
   {
    "id": "team_kl8vbp7aq5u",
    "name": "Sporting CP",
    "seed": 92,
-   "eligible": true
+   "eligible": true,
+   "stars": 4.5
   },
   {
    "id": "team_2iwy8zuaq5u",
    "name": "Nottingham Forest",
    "seed": 93,
-   "eligible": true
+   "eligible": true,
+   "stars": 4.5
   },
   {
    "id": "team_m0qed3daq5u",
@@ -762,67 +789,78 @@
    "id": "team_bd3mrzqaq5u",
    "name": "Fenerbahçe",
    "seed": 95,
-   "eligible": true
+   "eligible": true,
+   "stars": 4.5
   },
   {
    "id": "team_pxxfjovaq5u",
    "name": "Villarreal CF",
    "seed": 96,
-   "eligible": true
+   "eligible": true,
+   "stars": 4.5
   },
   {
    "id": "team_2kebp2baq5u",
    "name": "Real Betis Balompié",
    "seed": 97,
-   "eligible": true
+   "eligible": true,
+   "stars": 4.5
   },
   {
    "id": "team_9sv2eslaq5u",
    "name": "Everton",
    "seed": 98,
-   "eligible": true
+   "eligible": true,
+   "stars": 4
   },
   {
    "id": "team_jtsl84zaq5u",
    "name": "FC Porto",
    "seed": 99,
-   "eligible": true
+   "eligible": true,
+   "stars": 4
   },
   {
    "id": "team_d90gm6xaq5u",
    "name": "Benfica",
    "seed": 100,
-   "eligible": true
+   "eligible": true,
+   "stars": 4
   },
   {
    "id": "team_2yjlufbaq5u",
    "name": "Brighton & Hove Albion",
    "seed": 101,
-   "eligible": true
+   "eligible": true,
+   "stars": 4
   },
   {
    "id": "team_z8l23vqaq5u",
    "name": "Al Nassr",
    "seed": 102,
-   "eligible": true
+   "eligible": true,
+   "stars": 4
   },
   {
    "id": "team_fbs7jk6aq5u",
    "name": "VfB Stuttgart",
    "seed": 103,
-   "eligible": true
+   "eligible": true,
+   "stars": 4
   },
   {
    "id": "team_cq7rcy8aq5u",
    "name": "Sunderland",
    "seed": 104,
-   "eligible": true
+   "eligible": true,
+   "stars": 4
   },
   {
    "id": "team_vcg8kzaaq5u",
    "name": "Eintracht Frankfurt",
    "seed": 105,
-   "eligible": true
+   "eligible": true,
+   "stars": 4
   },
   {
    "id": "team_e7ku25raq5u",
@@ -834,157 +872,183 @@
    "id": "team_zq8ttpiaq5u",
    "name": "Fulham",
    "seed": 107,
-   "eligible": true
+   "eligible": true,
+   "stars": 4
   },
   {
    "id": "team_9ciy8wdaq5u",
    "name": "AFC Bournemouth",
    "seed": 108,
-   "eligible": true
+   "eligible": true,
+   "stars": 4
   },
   {
    "id": "team_cdf230jaq5u",
    "name": "Real Sociedad",
    "seed": 109,
-   "eligible": true
+   "eligible": true,
+   "stars": 4
   },
   {
    "id": "team_ndd4v7taq5u",
    "name": "Brentford",
    "seed": 110,
-   "eligible": true
+   "eligible": true,
+   "stars": 4
   },
   {
    "id": "team_clinaaraq5u",
    "name": "Olympique Lyonnais",
    "seed": 111,
-   "eligible": true
+   "eligible": true,
+   "stars": 4
   },
   {
    "id": "team_suk2raeaq5u",
    "name": "AS Monaco",
    "seed": 112,
-   "eligible": true
+   "eligible": true,
+   "stars": 4
   },
   {
    "id": "team_i05vp4qaq5u",
    "name": "CA Osasuna",
    "seed": 113,
-   "eligible": true
+   "eligible": true,
+   "stars": 4
   },
   {
    "id": "team_cs9up2laq5u",
    "name": "Rayo Vallecano",
    "seed": 114,
-   "eligible": true
+   "eligible": true,
+   "stars": 4
   },
   {
    "id": "team_4c4qr6raq5u",
    "name": "West Ham United",
    "seed": 115,
-   "eligible": true
+   "eligible": true,
+   "stars": 4
   },
   {
    "id": "team_9smjdduaq5u",
    "name": "Club Brugge",
    "seed": 116,
-   "eligible": true
+   "eligible": true,
+   "stars": 4
   },
   {
    "id": "team_y926r5paq5u",
    "name": "RC Lens",
    "seed": 117,
-   "eligible": true
+   "eligible": true,
+   "stars": 4
   },
   {
    "id": "team_chkbw5xaq5u",
    "name": "Boca Juniors",
    "seed": 118,
-   "eligible": true
+   "eligible": true,
+   "stars": 4
   },
   {
    "id": "team_6lwpj1faq5u",
    "name": "Paris FC",
    "seed": 119,
-   "eligible": true
+   "eligible": true,
+   "stars": 4
   },
   {
    "id": "team_3bzkd66aq5u",
    "name": "PSV",
    "seed": 120,
-   "eligible": true
+   "eligible": true,
+   "stars": 4
   },
   {
    "id": "team_axnwlhjaq5u",
    "name": "TSG 1899 Hoffenheim",
    "seed": 121,
-   "eligible": true
+   "eligible": true,
+   "stars": 4
   },
   {
    "id": "team_3eajqjoaq5u",
    "name": "RC Celta de Vigo",
    "seed": 122,
-   "eligible": true
+   "eligible": true,
+   "stars": 4
   },
   {
    "id": "team_ybxbm5xaq5u",
    "name": "Girona FC",
    "seed": 123,
-   "eligible": true
+   "eligible": true,
+   "stars": 4
   },
   {
    "id": "team_01m7xpqaq5u",
    "name": "Como",
    "seed": 124,
-   "eligible": true
+   "eligible": true,
+   "stars": 4
   },
   {
    "id": "team_wn2wqbaaq5u",
    "name": "Fiorentina",
    "seed": 125,
-   "eligible": true
+   "eligible": true,
+   "stars": 4
   },
   {
    "id": "team_q9a7yysaq5u",
    "name": "Olympiacos",
    "seed": 126,
-   "eligible": true
+   "eligible": true,
+   "stars": 4
   },
   {
    "id": "team_f5cv0u5aq5u",
    "name": "LOSC Lille",
    "seed": 127,
-   "eligible": true
+   "eligible": true,
+   "stars": 4
   },
   {
    "id": "team_sho733xaq5u",
    "name": "Bologna",
    "seed": 128,
-   "eligible": true
+   "eligible": true,
+   "stars": 4
   },
   {
    "id": "team_pxd9dyvgh4x",
    "name": "Inter",
    "seed": 129,
-   "eligible": true
+   "eligible": true,
+   "stars": 5
   },
   {
    "id": "team_1zfkse4gh4x",
    "name": "AC Milan",
    "seed": 130,
-   "eligible": true
+   "eligible": true,
+   "stars": 4.5
   },
   {
    "id": "team_vnexn7cgh4x",
    "name": "Atalanta",
    "seed": 131,
-   "eligible": true
+   "eligible": true,
+   "stars": 4.5
   },
   {
    "id": "team_pghfyiqgh4x",
    "name": "Lazio",
    "seed": 132,
-   "eligible": true
+   "eligible": true,
+   "stars": 4
   }
  ],
  "players": [
@@ -993,6 +1057,12 @@
    "name": "Влад",
    "avatar": "⚽",
    "createdAt": "2026-12-11T18:01:34.473Z"
+  },
+  {
+   "id": "player_epjubjplysl",
+   "name": "Ігор",
+   "avatar": "🛡️",
+   "createdAt": "2026-12-11T18:01:45.573Z"
   }
  ],
  "footballers": [],
@@ -1004,7 +1074,7 @@
    "format": "swiss",
    "teamType": "club",
    "createdAt": "2026-12-11T17:57:34.139Z",
-   "updatedAt": "2026-12-11T18:01:34.473Z",
+   "updatedAt": "2026-12-11T18:05:32.313Z",
    "status": "active",
    "activeRound": 1,
    "teams": [
