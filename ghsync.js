@@ -194,7 +194,9 @@
       newer ? "На GitHub новіша версія — натисни «⬇ Отримати»." :
       st.dirty ? "● Є зміни, які ще не надіслано." : st.sha ? "✓ База збігається з GitHub." : "Базу з GitHub ще не отримували.";
     return `<div class="section card" id="ghCard"><div class="section-head"><h2>☁ GitHub — спільна база (${esc(GAME.name)})</h2>
-      ${configured(c) ? `<a class="small" href="${esc(repoUrl(c))}" target="_blank" rel="noopener">${esc(c.owner)}/${esc(c.repo)}</a>` : ""}</div>
+      <span class="small">${configured(c) ? `<a href="${esc(repoUrl(c))}" target="_blank" rel="noopener">${esc(c.owner)}/${esc(c.repo)}</a>` : ""}
+      ${/^https?:/.test(location.protocol) && window.GAMES ? " · гра: " + Object.entries(GAMES).map(([k, g]) => k === GAME.key ? `<b>${esc(g.name)}</b>` :
+        `<a href="?game=${k}">${esc(g.name)}</a>`).join(" / ") : ""}</span></div>
       <div class="notice">База зберігається у файлі <code>${esc(filePath())}</code> репозиторію. «⬇ Отримати» замінює базу на цьому ПК версією з GitHub,
       «⬆ Надіслати» — записує вашу. Порядок роботи: <b>Отримати → змінити → Надіслати</b>. Якщо хтось надіслав зміни після вашого «Отримати»,
       надсилання зупиниться й попередить, щоб не стерти чужі зміни.</div>
