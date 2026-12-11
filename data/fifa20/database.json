@@ -1074,7 +1074,7 @@
    "format": "swiss",
    "teamType": "club",
    "createdAt": "2026-12-11T17:57:34.139Z",
-   "updatedAt": "2026-12-11T19:18:55.725Z",
+   "updatedAt": "2026-12-11T19:23:17.152Z",
    "status": "active",
    "activeRound": 1,
    "teams": [
@@ -2633,6 +2633,15 @@
      {
       "id": "cl_d2og6oed7fx",
       "at": "2026-12-11T19:18:55.725Z",
+      "tid": "t_pw30iyagksb",
+      "mid": null,
+      "d": 1
+     }
+    ],
+    "b51": [
+     {
+      "id": "cl_ds3ewt0it5s",
+      "at": "2026-12-11T19:23:17.152Z",
       "tid": "t_pw30iyagksb",
       "mid": null,
       "d": 1
