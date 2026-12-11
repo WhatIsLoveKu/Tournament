@@ -55,7 +55,7 @@
     const ini=()=>{ el.classList.add("ini"); el.textContent=initials(name); el.style.setProperty("--h",hue(name)); };
     if(fid&&ids.has(fid)){
       const img=document.createElement("img");
-      img.alt=""; img.decoding="async";
+      img.alt=""; img.decoding="async"; img.loading="lazy";
       img.src=encodeURI((photoBase.get(fid)||BASE)+fid+EXT);
       img.onerror=()=>{ img.remove(); ini(); };
       el.appendChild(img);
