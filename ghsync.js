@@ -73,6 +73,19 @@
     return new TextDecoder().decode(bytes);
   }
 
+  /* Автор коміту — службова адреса GitHub (<id>+<акаунт>@users.noreply.github.com), а не особиста пошта:
+     без явного автора GitHub підписує коміт основною поштою власника токена, і в публічному репо її видно всім. */
+  let ident = null;
+  async function author() {
+    if (ident) return ident;
+    try {
+      const r = await api("GET", "/user");
+      const u = r.json || {};
+      if (u.login) ident = { name: u.login, email: `${u.id ? u.id + "+" : ""}${u.login}@users.noreply.github.com` };
+    } catch (e) { /* токен без доступу до профілю — нижче запасна адреса */ }
+    return ident || (ident = { name: "Tournament constructor", email: "constructor-bot@users.noreply.github.com" });
+  }
+
   /* Що НЕ має потрапити в публічний репозиторій. */
   function publicCopy(db) {
     const out = JSON.parse(JSON.stringify(db));
@@ -134,6 +147,7 @@
       branch: c.branch || "main",
     };
     if (meta) body.sha = meta.sha;
+    body.author = body.committer = await author();
     let r;
     try { r = await api("PUT", contentsPath(c), body); }
     catch (e) {
