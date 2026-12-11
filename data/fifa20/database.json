@@ -987,7 +987,14 @@
    "eligible": true
   }
  ],
- "players": [],
+ "players": [
+  {
+   "id": "player_szmjp29lq89",
+   "name": "Влад",
+   "avatar": "⚽",
+   "createdAt": "2026-12-11T18:01:34.473Z"
+  }
+ ],
  "footballers": [],
  "tournaments": [
   {
@@ -997,7 +1004,7 @@
    "format": "swiss",
    "teamType": "club",
    "createdAt": "2026-12-11T17:57:34.139Z",
-   "updatedAt": "2026-12-11T17:59:27.259Z",
+   "updatedAt": "2026-12-11T18:01:34.473Z",
    "status": "active",
    "activeRound": 1,
    "teams": [
