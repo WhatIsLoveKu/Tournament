@@ -49,7 +49,9 @@
   function starLookup() {
     if (_starLookup) return _starLookup;
     _starLookup = new Map();
-    const tbl = window.CLUBDRAW_STAR_TABLE || {};
+    // стандартна зірковість — своя для кожної гри (FC 26: CLUBDRAW_STAR_TABLE_FC26)
+    const g = (window.GAME && window.GAME.key) || "fifa20";
+    const tbl = (g === "fc26" && window.CLUBDRAW_STAR_TABLE_FC26) || window.CLUBDRAW_STAR_TABLE || {};
     Object.keys(tbl).forEach((tier) => tbl[tier].forEach((n) => _starLookup.set(nameKey(n), Number(tier))));
     return _starLookup;
   }
