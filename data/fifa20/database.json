@@ -7018,7 +7018,7 @@
    "format": "swiss",
    "teamType": "club",
    "createdAt": "2026-12-11T17:57:34.139Z",
-   "updatedAt": "2026-12-12T23:07:32.507Z",
+   "updatedAt": "2026-12-12T23:09:08.651Z",
    "status": "active",
    "activeRound": 1,
    "teams": [
@@ -7994,7 +7994,7 @@
    "rounds": [
     {
      "number": 1,
-     "status": "open",
+     "status": "complete",
      "matches": [
       {
        "id": "m_e4vreeew9s5",
@@ -16342,11 +16342,11 @@
        "completedAt": "2026-12-12T22:28:35.896Z"
       }
      ],
-     "completedAt": null
+     "completedAt": "2026-12-12T23:09:08.651Z"
     },
     {
      "number": 2,
-     "status": "locked",
+     "status": "open",
      "matches": [],
      "completedAt": null
     },
