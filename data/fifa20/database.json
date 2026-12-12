@@ -1074,7 +1074,7 @@
    "format": "swiss",
    "teamType": "club",
    "createdAt": "2026-12-11T17:57:34.139Z",
-   "updatedAt": "2026-12-11T21:34:50.256Z",
+   "updatedAt": "2026-12-12T10:59:28.599Z",
    "status": "active",
    "activeRound": 1,
    "teams": [
@@ -1939,7 +1939,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-11T18:09:46.374Z"
+       "createdAt": "2026-12-11T18:09:46.374Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_mhg3hxew9s6",
@@ -1956,7 +1958,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-11T18:09:46.374Z"
+       "createdAt": "2026-12-11T18:09:46.374Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_gxfq9a3w9s6",
@@ -1973,7 +1977,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-11T18:09:46.374Z"
+       "createdAt": "2026-12-11T18:09:46.374Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_dk75w96w9s6",
@@ -1990,7 +1996,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-11T18:09:46.374Z"
+       "createdAt": "2026-12-11T18:09:46.374Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_0u7s5vsw9s6",
@@ -2007,7 +2015,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-11T18:09:46.374Z"
+       "createdAt": "2026-12-11T18:09:46.374Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_6bxkr91w9s6",
@@ -2024,7 +2034,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-11T18:09:46.374Z"
+       "createdAt": "2026-12-11T18:09:46.374Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_5yqivqow9s6",
@@ -2041,7 +2053,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-11T18:09:46.374Z"
+       "createdAt": "2026-12-11T18:09:46.374Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_e38ws7cw9s6",
@@ -2058,7 +2072,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-11T18:09:46.374Z"
+       "createdAt": "2026-12-11T18:09:46.374Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_923qmzpw9s6",
@@ -2075,7 +2091,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-11T18:09:46.374Z"
+       "createdAt": "2026-12-11T18:09:46.374Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_qdcf693w9s6",
@@ -2092,7 +2110,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-11T18:09:46.374Z"
+       "createdAt": "2026-12-11T18:09:46.374Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_673mephw9s6",
@@ -2109,7 +2129,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-11T18:09:46.374Z"
+       "createdAt": "2026-12-11T18:09:46.374Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_marr0pcw9s6",
@@ -2126,7 +2148,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-11T18:09:46.374Z"
+       "createdAt": "2026-12-11T18:09:46.374Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_z2q8widw9s6",
@@ -2143,7 +2167,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-11T18:09:46.374Z"
+       "createdAt": "2026-12-11T18:09:46.374Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_a9kdx4sw9s6",
@@ -2160,7 +2186,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-11T18:09:46.374Z"
+       "createdAt": "2026-12-11T18:09:46.374Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_4oynevaw9s6",
@@ -2177,7 +2205,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-11T18:09:46.374Z"
+       "createdAt": "2026-12-11T18:09:46.374Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_12r7qw4w9s6",
@@ -2194,7 +2224,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-11T18:09:46.374Z"
+       "createdAt": "2026-12-11T18:09:46.374Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_soxevodw9s6",
@@ -2211,7 +2243,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-11T18:09:46.374Z"
+       "createdAt": "2026-12-11T18:09:46.374Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_fwnv5p5w9s6",
@@ -2228,7 +2262,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-11T18:09:46.374Z"
+       "createdAt": "2026-12-11T18:09:46.374Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_oioevc1w9s6",
@@ -2245,7 +2281,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-11T18:09:46.374Z"
+       "createdAt": "2026-12-11T18:09:46.374Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_4tp2fqlw9s6",
@@ -2262,7 +2300,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-11T18:09:46.374Z"
+       "createdAt": "2026-12-11T18:09:46.374Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_a6m9379w9s6",
@@ -2279,7 +2319,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-11T18:09:46.374Z"
+       "createdAt": "2026-12-11T18:09:46.374Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_vvafpv7w9s6",
@@ -2296,7 +2338,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-11T18:09:46.374Z"
+       "createdAt": "2026-12-11T18:09:46.374Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_mp3hov4w9s6",
@@ -2313,7 +2357,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-11T18:09:46.374Z"
+       "createdAt": "2026-12-11T18:09:46.374Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_a2q0rpww9s6",
@@ -2330,7 +2376,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-11T18:09:46.374Z"
+       "createdAt": "2026-12-11T18:09:46.374Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_003gusgw9s6",
@@ -2347,7 +2395,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-11T18:09:46.374Z"
+       "createdAt": "2026-12-11T18:09:46.374Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_vq26jxdw9s6",
@@ -2364,7 +2414,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-11T18:09:46.374Z"
+       "createdAt": "2026-12-11T18:09:46.374Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_bt2z5r4w9s6",
@@ -2381,7 +2433,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-11T18:09:46.374Z"
+       "createdAt": "2026-12-11T18:09:46.374Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_pscbbt1w9s6",
@@ -2398,7 +2452,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-11T18:09:46.374Z"
+       "createdAt": "2026-12-11T18:09:46.374Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_fm62nz3w9s6",
@@ -2415,7 +2471,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-11T18:09:46.374Z"
+       "createdAt": "2026-12-11T18:09:46.374Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_dern1d8w9s6",
@@ -2432,7 +2490,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-11T18:09:46.374Z"
+       "createdAt": "2026-12-11T18:09:46.374Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_jphbu3gw9s6",
@@ -2449,7 +2509,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-11T18:09:46.374Z"
+       "createdAt": "2026-12-11T18:09:46.374Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_hkaaf3kw9s6",
@@ -2466,7 +2528,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-11T18:09:46.374Z"
+       "createdAt": "2026-12-11T18:09:46.374Z",
+       "playerStats1": [],
+       "playerStats2": []
       }
      ],
      "completedAt": null
@@ -2661,6 +2725,13 @@
       "tid": "t_pw30iyagksb",
       "mid": null,
       "d": 1
+     },
+     {
+      "id": "cl_hjl19hwyrae",
+      "at": "2026-12-12T10:59:28.550Z",
+      "tid": "t_pw30iyagksb",
+      "mid": null,
+      "d": 1
      }
     ],
     "b51": [
@@ -2812,6 +2883,11 @@
    },
    "player_epjubjplysl|b23|m:t_pw30iyagksb:-": {
     "at": "2026-12-11T21:34:50.256Z",
+    "tid": "t_pw30iyagksb",
+    "mid": null
+   },
+   "player_epjubjplysl|b13|t:t_pw30iyagksb": {
+    "at": "2026-12-12T10:59:28.599Z",
     "tid": "t_pw30iyagksb",
     "mid": null
    }
