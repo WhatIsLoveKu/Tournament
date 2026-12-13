@@ -7018,7 +7018,7 @@
    "format": "swiss",
    "teamType": "club",
    "createdAt": "2026-12-11T17:57:34.139Z",
-   "updatedAt": "2026-12-13T19:51:32.285Z",
+   "updatedAt": "2026-12-13T19:53:18.340Z",
    "status": "active",
    "activeRound": 1,
    "teams": [
@@ -7058,11 +7058,12 @@
      "id": "team_abykn67aq5u",
      "name": "Al Hilal",
      "seed": 3,
-     "wins": 0,
+     "wins": 1,
      "losses": 1,
      "status": "active",
      "matchIds": [
-      "m_gxfq9a3w9s6"
+      "m_gxfq9a3w9s6",
+      "m_hgfoxwubv48"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -7904,10 +7905,11 @@
      "name": "Real Sociedad",
      "seed": 56,
      "wins": 0,
-     "losses": 1,
+     "losses": 2,
      "status": "active",
      "matchIds": [
-      "m_mp3hov4w9s6"
+      "m_mp3hov4w9s6",
+      "m_hgfoxwubv48"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -16913,19 +16915,20 @@
        "basket": "0-1",
        "team1": "team_cdf230jaq5u",
        "team2": "team_abykn67aq5u",
-       "winner": null,
-       "score1": null,
-       "score2": null,
-       "pen1": null,
-       "pen2": null,
+       "winner": "team_abykn67aq5u",
+       "score1": 0,
+       "score2": 0,
+       "pen1": 4,
+       "pen2": 5,
        "yellow1": 0,
        "red1": 0,
        "yellow2": 0,
        "red2": 0,
-       "status": "pending",
+       "status": "complete",
        "createdAt": "2026-12-12T23:17:30.056Z",
        "playerStats1": [],
-       "playerStats2": []
+       "playerStats2": [],
+       "completedAt": "2026-12-13T19:53:18.340Z"
       },
       {
        "id": "m_l9b8ehpbv48",
