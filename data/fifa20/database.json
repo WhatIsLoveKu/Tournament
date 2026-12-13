@@ -7018,7 +7018,7 @@
    "format": "swiss",
    "teamType": "club",
    "createdAt": "2026-12-11T17:57:34.139Z",
-   "updatedAt": "2026-12-13T19:53:18.340Z",
+   "updatedAt": "2026-12-13T19:53:34.518Z",
    "status": "active",
    "activeRound": 1,
    "teams": [
@@ -7490,11 +7490,12 @@
      "id": "team_zq8ttpiaq5u",
      "name": "Fulham",
      "seed": 30,
-     "wins": 0,
+     "wins": 1,
      "losses": 1,
      "status": "active",
      "matchIds": [
-      "m_4oynevaw9s6"
+      "m_4oynevaw9s6",
+      "m_jbz4ywjbv48"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -7650,10 +7651,11 @@
      "name": "Manchester United",
      "seed": 40,
      "wins": 0,
-     "losses": 1,
+     "losses": 2,
      "status": "active",
      "matchIds": [
-      "m_bt2z5r4w9s6"
+      "m_bt2z5r4w9s6",
+      "m_jbz4ywjbv48"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -16995,19 +16997,20 @@
        "basket": "0-1",
        "team1": "team_zq8ttpiaq5u",
        "team2": "team_k76xr0saq5u",
-       "winner": null,
-       "score1": null,
-       "score2": null,
+       "winner": "team_zq8ttpiaq5u",
+       "score1": 4,
+       "score2": 2,
        "pen1": null,
        "pen2": null,
        "yellow1": 0,
        "red1": 0,
        "yellow2": 0,
        "red2": 0,
-       "status": "pending",
+       "status": "complete",
        "createdAt": "2026-12-12T23:17:30.056Z",
        "playerStats1": [],
-       "playerStats2": []
+       "playerStats2": [],
+       "completedAt": "2026-12-13T19:53:34.518Z"
       },
       {
        "id": "m_i8s1kzdbv48",
