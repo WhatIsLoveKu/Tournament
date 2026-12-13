@@ -7018,7 +7018,7 @@
    "format": "swiss",
    "teamType": "club",
    "createdAt": "2026-12-11T17:57:34.139Z",
-   "updatedAt": "2026-12-13T00:11:00.170Z",
+   "updatedAt": "2026-12-13T16:37:40.726Z",
    "status": "active",
    "activeRound": 1,
    "teams": [
@@ -16363,7 +16363,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-12T23:17:30.056Z"
+       "createdAt": "2026-12-12T23:17:30.056Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_ct2m7kubv48",
@@ -16380,7 +16382,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-12T23:17:30.056Z"
+       "createdAt": "2026-12-12T23:17:30.056Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_u99y1tzbv48",
@@ -16397,7 +16401,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-12T23:17:30.056Z"
+       "createdAt": "2026-12-12T23:17:30.056Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_qk34n4lbv48",
@@ -16414,7 +16420,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-12T23:17:30.056Z"
+       "createdAt": "2026-12-12T23:17:30.056Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_9ugvf4gbv48",
@@ -16431,7 +16439,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-12T23:17:30.056Z"
+       "createdAt": "2026-12-12T23:17:30.056Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_1vc4wu0bv48",
@@ -16448,7 +16458,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-12T23:17:30.056Z"
+       "createdAt": "2026-12-12T23:17:30.056Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_bx14ctqbv48",
@@ -16465,7 +16477,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-12T23:17:30.056Z"
+       "createdAt": "2026-12-12T23:17:30.056Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_rxma176bv48",
@@ -16482,7 +16496,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-12T23:17:30.056Z"
+       "createdAt": "2026-12-12T23:17:30.056Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_s1nux4hbv48",
@@ -16499,7 +16515,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-12T23:17:30.056Z"
+       "createdAt": "2026-12-12T23:17:30.056Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_hg7x3ppbv48",
@@ -16516,7 +16534,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-12T23:17:30.056Z"
+       "createdAt": "2026-12-12T23:17:30.056Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_dawqtjebv48",
@@ -16533,7 +16553,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-12T23:17:30.056Z"
+       "createdAt": "2026-12-12T23:17:30.056Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_0nyr4ckbv48",
@@ -16550,7 +16572,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-12T23:17:30.056Z"
+       "createdAt": "2026-12-12T23:17:30.056Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_p8w15blbv48",
@@ -16567,7 +16591,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-12T23:17:30.056Z"
+       "createdAt": "2026-12-12T23:17:30.056Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_w24lo2tbv48",
@@ -16584,7 +16610,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-12T23:17:30.056Z"
+       "createdAt": "2026-12-12T23:17:30.056Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_62nmfjrbv48",
@@ -16601,7 +16629,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-12T23:17:30.056Z"
+       "createdAt": "2026-12-12T23:17:30.056Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_im71mm0bv48",
@@ -16618,7 +16648,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-12T23:17:30.056Z"
+       "createdAt": "2026-12-12T23:17:30.056Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_f5g3u49bv48",
@@ -16635,7 +16667,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-12T23:17:30.056Z"
+       "createdAt": "2026-12-12T23:17:30.056Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_tpsv238bv48",
@@ -16652,7 +16686,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-12T23:17:30.056Z"
+       "createdAt": "2026-12-12T23:17:30.056Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_3x2k631bv48",
@@ -16669,7 +16705,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-12T23:17:30.056Z"
+       "createdAt": "2026-12-12T23:17:30.056Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_r8r0cjmbv48",
@@ -16686,7 +16724,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-12T23:17:30.056Z"
+       "createdAt": "2026-12-12T23:17:30.056Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_ypku87wbv48",
@@ -16703,7 +16743,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-12T23:17:30.056Z"
+       "createdAt": "2026-12-12T23:17:30.056Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_cev77hjbv48",
@@ -16720,7 +16762,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-12T23:17:30.056Z"
+       "createdAt": "2026-12-12T23:17:30.056Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_nd72f2lbv48",
@@ -16737,7 +16781,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-12T23:17:30.056Z"
+       "createdAt": "2026-12-12T23:17:30.056Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_d4kg81abv48",
@@ -16754,7 +16800,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-12T23:17:30.056Z"
+       "createdAt": "2026-12-12T23:17:30.056Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_ma75nx0bv48",
@@ -16771,7 +16819,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-12T23:17:30.056Z"
+       "createdAt": "2026-12-12T23:17:30.056Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_hgfoxwubv48",
@@ -16788,7 +16838,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-12T23:17:30.056Z"
+       "createdAt": "2026-12-12T23:17:30.056Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_l9b8ehpbv48",
@@ -16805,7 +16857,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-12T23:17:30.056Z"
+       "createdAt": "2026-12-12T23:17:30.056Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_b2hdt8rbv48",
@@ -16822,7 +16876,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-12T23:17:30.056Z"
+       "createdAt": "2026-12-12T23:17:30.056Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_lg9zqx5bv48",
@@ -16839,7 +16895,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-12T23:17:30.056Z"
+       "createdAt": "2026-12-12T23:17:30.056Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_jbz4ywjbv48",
@@ -16856,7 +16914,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-12T23:17:30.056Z"
+       "createdAt": "2026-12-12T23:17:30.056Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_i8s1kzdbv48",
@@ -16873,7 +16933,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-12T23:17:30.056Z"
+       "createdAt": "2026-12-12T23:17:30.056Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_rrqgdtkbv48",
@@ -16890,7 +16952,9 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-12T23:17:30.056Z"
+       "createdAt": "2026-12-12T23:17:30.056Z",
+       "playerStats1": [],
+       "playerStats2": []
       }
      ],
      "completedAt": null
@@ -17242,6 +17306,15 @@
      {
       "id": "cl_iegga8g7zi9",
       "at": "2026-12-11T21:34:50.241Z",
+      "tid": "t_pw30iyagksb",
+      "mid": null,
+      "d": 1
+     }
+    ],
+    "b30": [
+     {
+      "id": "cl_i9wsl2yhjhy",
+      "at": "2026-12-13T16:37:40.726Z",
       "tid": "t_pw30iyagksb",
       "mid": null,
       "d": 1
