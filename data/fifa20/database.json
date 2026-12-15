@@ -8180,7 +8180,7 @@
    "format": "swiss",
    "teamType": "club",
    "createdAt": "2026-12-11T17:57:34.139Z",
-   "updatedAt": "2026-12-15T21:41:38.962Z",
+   "updatedAt": "2026-12-15T21:49:32.988Z",
    "status": "active",
    "activeRound": 1,
    "teams": [
@@ -26087,7 +26087,7 @@
     },
     {
      "number": 3,
-     "status": "open",
+     "status": "complete",
      "matches": [
       {
        "id": "m_b82fh93yxya",
@@ -34399,11 +34399,11 @@
        "completedAt": "2026-12-15T21:38:55.921Z"
       }
      ],
-     "completedAt": null
+     "completedAt": "2026-12-15T21:49:32.988Z"
     },
     {
      "number": 4,
-     "status": "locked",
+     "status": "open",
      "matches": [],
      "completedAt": null
     },
