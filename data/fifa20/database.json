@@ -7774,7 +7774,7 @@
    "format": "swiss",
    "teamType": "club",
    "createdAt": "2026-12-11T17:57:34.139Z",
-   "updatedAt": "2026-12-13T21:13:45.755Z",
+   "updatedAt": "2026-12-15T21:36:54.353Z",
    "status": "active",
    "activeRound": 1,
    "teams": [
@@ -7782,12 +7782,13 @@
      "id": "team_1zfkse4gh4x",
      "name": "AC Milan",
      "seed": 1,
-     "wins": 1,
+     "wins": 2,
      "losses": 1,
      "status": "active",
      "matchIds": [
       "m_dern1d8w9s6",
-      "m_l9b8ehpbv48"
+      "m_l9b8ehpbv48",
+      "m_jpvnqdeyxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -7798,12 +7799,13 @@
      "id": "team_9ciy8wdaq5u",
      "name": "AFC Bournemouth",
      "seed": 2,
-     "wins": 1,
+     "wins": 2,
      "losses": 1,
      "status": "active",
      "matchIds": [
       "m_dk75w96w9s6",
-      "m_hg7x3ppbv48"
+      "m_hg7x3ppbv48",
+      "m_96u1rc3yxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -7814,12 +7816,13 @@
      "id": "team_abykn67aq5u",
      "name": "Al Hilal",
      "seed": 3,
-     "wins": 1,
+     "wins": 2,
      "losses": 1,
      "status": "active",
      "matchIds": [
       "m_gxfq9a3w9s6",
-      "m_hgfoxwubv48"
+      "m_hgfoxwubv48",
+      "m_llh2m9nyxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -7831,11 +7834,12 @@
      "name": "Al Nassr",
      "seed": 4,
      "wins": 0,
-     "losses": 2,
-     "status": "active",
+     "losses": 3,
+     "status": "eliminated",
      "matchIds": [
       "m_12r7qw4w9s6",
-      "m_3x2k631bv48"
+      "m_3x2k631bv48",
+      "m_72shu8iyxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -7847,11 +7851,12 @@
      "name": "Arsenal",
      "seed": 5,
      "wins": 1,
-     "losses": 1,
+     "losses": 2,
      "status": "active",
      "matchIds": [
       "m_e38ws7cw9s6",
-      "m_0nyr4ckbv48"
+      "m_0nyr4ckbv48",
+      "m_3ekzmcsyxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -7862,12 +7867,13 @@
      "id": "team_suk2raeaq5u",
      "name": "AS Monaco",
      "seed": 6,
-     "wins": 0,
+     "wins": 1,
      "losses": 2,
      "status": "active",
      "matchIds": [
       "m_fm62nz3w9s6",
-      "m_l9b8ehpbv48"
+      "m_l9b8ehpbv48",
+      "m_s5ou9tiyxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -7879,11 +7885,12 @@
      "name": "Aston Villa",
      "seed": 7,
      "wins": 1,
-     "losses": 1,
+     "losses": 2,
      "status": "active",
      "matchIds": [
       "m_jphbu3gw9s6",
-      "m_nd72f2lbv48"
+      "m_nd72f2lbv48",
+      "m_fog46e4yxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -7895,11 +7902,12 @@
      "name": "Atalanta",
      "seed": 8,
      "wins": 1,
-     "losses": 1,
+     "losses": 2,
      "status": "active",
      "matchIds": [
       "m_qdcf693w9s6",
-      "m_tpsv238bv48"
+      "m_tpsv238bv48",
+      "m_p02aoh8yxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -7910,12 +7918,13 @@
      "id": "team_3hiejxaaq5u",
      "name": "Athletic Club de Bilbao",
      "seed": 9,
-     "wins": 2,
+     "wins": 3,
      "losses": 0,
-     "status": "active",
+     "status": "qualified",
      "matchIds": [
       "m_923qmzpw9s6",
-      "m_s1nux4hbv48"
+      "m_s1nux4hbv48",
+      "m_4wosj2tyxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -7926,12 +7935,13 @@
      "id": "team_zij0g7caq5u",
      "name": "Atlético de Madrid",
      "seed": 10,
-     "wins": 2,
+     "wins": 3,
      "losses": 0,
-     "status": "active",
+     "status": "qualified",
      "matchIds": [
       "m_pscbbt1w9s6",
-      "m_u99y1tzbv48"
+      "m_u99y1tzbv48",
+      "m_nyohh7syxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -7942,12 +7952,13 @@
      "id": "team_ghl009iaq5u",
      "name": "Bayer 04 Leverkusen",
      "seed": 11,
-     "wins": 1,
+     "wins": 2,
      "losses": 1,
      "status": "active",
      "matchIds": [
       "m_6bxkr91w9s6",
-      "m_cev77hjbv48"
+      "m_cev77hjbv48",
+      "m_fog46e4yxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -7959,11 +7970,12 @@
      "name": "Bayern München",
      "seed": 12,
      "wins": 1,
-     "losses": 1,
+     "losses": 2,
      "status": "active",
      "matchIds": [
       "m_marr0pcw9s6",
-      "m_1vc4wu0bv48"
+      "m_1vc4wu0bv48",
+      "m_8l7xjz6yxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -7974,12 +7986,13 @@
      "id": "team_d90gm6xaq5u",
      "name": "Benfica",
      "seed": 13,
-     "wins": 1,
+     "wins": 2,
      "losses": 1,
      "status": "active",
      "matchIds": [
       "m_a2q0rpww9s6",
-      "m_rrqgdtkbv48"
+      "m_rrqgdtkbv48",
+      "m_dye9zneyxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -7990,12 +8003,13 @@
      "id": "team_chkbw5xaq5u",
      "name": "Boca Juniors",
      "seed": 14,
-     "wins": 1,
+     "wins": 2,
      "losses": 1,
      "status": "active",
      "matchIds": [
       "m_marr0pcw9s6",
-      "m_lg9zqx5bv48"
+      "m_lg9zqx5bv48",
+      "m_v7ri1s5yxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8007,11 +8021,12 @@
      "name": "Bologna",
      "seed": 15,
      "wins": 1,
-     "losses": 1,
+     "losses": 2,
      "status": "active",
      "matchIds": [
       "m_jphbu3gw9s6",
-      "m_dawqtjebv48"
+      "m_dawqtjebv48",
+      "m_8bgqu9tyxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8022,12 +8037,13 @@
      "id": "team_e58xf75aq5u",
      "name": "Borussia Dortmund",
      "seed": 16,
-     "wins": 1,
+     "wins": 2,
      "losses": 1,
      "status": "active",
      "matchIds": [
       "m_hkaaf3kw9s6",
-      "m_rxma176bv48"
+      "m_rxma176bv48",
+      "m_pys4mmlyxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8039,11 +8055,12 @@
      "name": "Brentford",
      "seed": 17,
      "wins": 1,
-     "losses": 1,
+     "losses": 2,
      "status": "active",
      "matchIds": [
       "m_fwnv5p5w9s6",
-      "m_ypku87wbv48"
+      "m_ypku87wbv48",
+      "m_wlj3ic5yxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8054,12 +8071,13 @@
      "id": "team_2yjlufbaq5u",
      "name": "Brighton & Hove Albion",
      "seed": 18,
-     "wins": 0,
+     "wins": 1,
      "losses": 2,
      "status": "active",
      "matchIds": [
       "m_oioevc1w9s6",
-      "m_ma75nx0bv48"
+      "m_ma75nx0bv48",
+      "m_5hrb4zyyxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8071,11 +8089,12 @@
      "name": "CA Osasuna",
      "seed": 19,
      "wins": 2,
-     "losses": 0,
+     "losses": 1,
      "status": "active",
      "matchIds": [
       "m_vvafpv7w9s6",
-      "m_0nyr4ckbv48"
+      "m_0nyr4ckbv48",
+      "m_4wosj2tyxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8086,12 +8105,13 @@
      "id": "team_g54scydaq5u",
      "name": "Chelsea",
      "seed": 20,
-     "wins": 1,
+     "wins": 2,
      "losses": 1,
      "status": "active",
      "matchIds": [
       "m_z2q8widw9s6",
-      "m_d4kg81abv48"
+      "m_d4kg81abv48",
+      "m_8l7xjz6yxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8102,12 +8122,13 @@
      "id": "team_9smjdduaq5u",
      "name": "Club Brugge",
      "seed": 21,
-     "wins": 1,
+     "wins": 2,
      "losses": 1,
      "status": "active",
      "matchIds": [
       "m_oioevc1w9s6",
-      "m_bx14ctqbv48"
+      "m_bx14ctqbv48",
+      "m_8bgqu9tyxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8119,11 +8140,12 @@
      "name": "Como",
      "seed": 22,
      "wins": 0,
-     "losses": 2,
-     "status": "active",
+     "losses": 3,
+     "status": "eliminated",
      "matchIds": [
       "m_003gusgw9s6",
-      "m_lg9zqx5bv48"
+      "m_lg9zqx5bv48",
+      "m_l59d34lyxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8151,11 +8173,12 @@
      "name": "Eintracht Frankfurt",
      "seed": 24,
      "wins": 2,
-     "losses": 0,
+     "losses": 1,
      "status": "active",
      "matchIds": [
       "m_003gusgw9s6",
-      "m_9ynclkibv48"
+      "m_9ynclkibv48",
+      "m_5eorc9syxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8166,12 +8189,13 @@
      "id": "team_9sv2eslaq5u",
      "name": "Everton",
      "seed": 25,
-     "wins": 1,
+     "wins": 2,
      "losses": 1,
      "status": "active",
      "matchIds": [
       "m_5yqivqow9s6",
-      "m_s1nux4hbv48"
+      "m_s1nux4hbv48",
+      "m_3ekzmcsyxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8182,12 +8206,13 @@
      "id": "team_9n321vyaq5u",
      "name": "FC Barcelona",
      "seed": 26,
-     "wins": 2,
+     "wins": 3,
      "losses": 0,
-     "status": "active",
+     "status": "qualified",
      "matchIds": [
       "m_a9kdx4sw9s6",
-      "m_9ugvf4gbv48"
+      "m_9ugvf4gbv48",
+      "m_t9i3s54yxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8198,12 +8223,13 @@
      "id": "team_jtsl84zaq5u",
      "name": "FC Porto",
      "seed": 27,
-     "wins": 1,
+     "wins": 2,
      "losses": 1,
      "status": "active",
      "matchIds": [
       "m_4oynevaw9s6",
-      "m_w24lo2tbv48"
+      "m_w24lo2tbv48",
+      "m_wlj3ic5yxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8215,11 +8241,12 @@
      "name": "Fenerbahçe",
      "seed": 28,
      "wins": 1,
-     "losses": 1,
+     "losses": 2,
      "status": "active",
      "matchIds": [
       "m_673mephw9s6",
-      "m_f5g3u49bv48"
+      "m_f5g3u49bv48",
+      "m_96u1rc3yxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8230,12 +8257,13 @@
      "id": "team_wn2wqbaaq5u",
      "name": "Fiorentina",
      "seed": 29,
-     "wins": 1,
+     "wins": 2,
      "losses": 1,
      "status": "active",
      "matchIds": [
       "m_dern1d8w9s6",
-      "m_p8w15blbv48"
+      "m_p8w15blbv48",
+      "m_ozigng8yxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8246,12 +8274,13 @@
      "id": "team_zq8ttpiaq5u",
      "name": "Fulham",
      "seed": 30,
-     "wins": 1,
+     "wins": 2,
      "losses": 1,
      "status": "active",
      "matchIds": [
       "m_4oynevaw9s6",
-      "m_jbz4ywjbv48"
+      "m_jbz4ywjbv48",
+      "m_y7ilzpiyxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8263,11 +8292,12 @@
      "name": "Galatasaray",
      "seed": 31,
      "wins": 2,
-     "losses": 0,
+     "losses": 1,
      "status": "active",
      "matchIds": [
       "m_vq26jxdw9s6",
-      "m_rxma176bv48"
+      "m_rxma176bv48",
+      "m_t9i3s54yxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8279,11 +8309,12 @@
      "name": "Girona FC",
      "seed": 32,
      "wins": 0,
-     "losses": 2,
-     "status": "active",
+     "losses": 3,
+     "status": "eliminated",
      "matchIds": [
       "m_0u7s5vsw9s6",
-      "m_b2hdt8rbv48"
+      "m_b2hdt8rbv48",
+      "m_lsfwev7yxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8294,12 +8325,13 @@
      "id": "team_pxd9dyvgh4x",
      "name": "Inter",
      "seed": 33,
-     "wins": 1,
+     "wins": 2,
      "losses": 1,
      "status": "active",
      "matchIds": [
       "m_dk75w96w9s6",
-      "m_ma75nx0bv48"
+      "m_ma75nx0bv48",
+      "m_ovj8t7uyxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8310,12 +8342,13 @@
      "id": "team_df25ri0aq5u",
      "name": "Inter Miami",
      "seed": 34,
-     "wins": 0,
+     "wins": 1,
      "losses": 2,
      "status": "active",
      "matchIds": [
       "m_4tp2fqlw9s6",
-      "m_f5g3u49bv48"
+      "m_f5g3u49bv48",
+      "m_onuopceyxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8326,12 +8359,13 @@
      "id": "team_3zmiqr2aq5u",
      "name": "Juventus",
      "seed": 35,
-     "wins": 2,
+     "wins": 3,
      "losses": 0,
-     "status": "active",
+     "status": "qualified",
      "matchIds": [
       "m_qdcf693w9s6",
-      "m_ct2m7kubv48"
+      "m_ct2m7kubv48",
+      "m_5eorc9syxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8343,11 +8377,12 @@
      "name": "Lazio",
      "seed": 36,
      "wins": 0,
-     "losses": 2,
-     "status": "active",
+     "losses": 3,
+     "status": "eliminated",
      "matchIds": [
       "m_e38ws7cw9s6",
-      "m_d4kg81abv48"
+      "m_d4kg81abv48",
+      "m_s5ou9tiyxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8358,12 +8393,13 @@
      "id": "team_1kotvziaq5u",
      "name": "Liverpool",
      "seed": 37,
-     "wins": 2,
+     "wins": 3,
      "losses": 0,
-     "status": "active",
+     "status": "qualified",
      "matchIds": [
       "m_a6m9379w9s6",
-      "m_p8w15blbv48"
+      "m_p8w15blbv48",
+      "m_0p7c0u3yxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8375,11 +8411,12 @@
      "name": "LOSC Lille",
      "seed": 38,
      "wins": 1,
-     "losses": 1,
+     "losses": 2,
      "status": "active",
      "matchIds": [
       "m_e4vreeew9s5",
-      "m_9ynclkibv48"
+      "m_9ynclkibv48",
+      "m_y7ilzpiyxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8391,11 +8428,12 @@
      "name": "Manchester City",
      "seed": 39,
      "wins": 2,
-     "losses": 0,
+     "losses": 1,
      "status": "active",
      "matchIds": [
       "m_6bxkr91w9s6",
-      "m_qk34n4lbv48"
+      "m_qk34n4lbv48",
+      "m_b82fh93yxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8406,12 +8444,13 @@
      "id": "team_k76xr0saq5u",
      "name": "Manchester United",
      "seed": 40,
-     "wins": 0,
+     "wins": 1,
      "losses": 2,
      "status": "active",
      "matchIds": [
       "m_bt2z5r4w9s6",
-      "m_jbz4ywjbv48"
+      "m_jbz4ywjbv48",
+      "m_t5wtre4yxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8423,11 +8462,12 @@
      "name": "Napoli",
      "seed": 41,
      "wins": 1,
-     "losses": 1,
+     "losses": 2,
      "status": "active",
      "matchIds": [
       "m_fm62nz3w9s6",
-      "m_ct2m7kubv48"
+      "m_ct2m7kubv48",
+      "m_v7ri1s5yxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8439,11 +8479,12 @@
      "name": "Newcastle United",
      "seed": 42,
      "wins": 2,
-     "losses": 0,
+     "losses": 1,
      "status": "active",
      "matchIds": [
       "m_fwnv5p5w9s6",
-      "m_im71mm0bv48"
+      "m_im71mm0bv48",
+      "m_5hvid8kyxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8455,11 +8496,12 @@
      "name": "Nottingham Forest",
      "seed": 43,
      "wins": 1,
-     "losses": 1,
+     "losses": 2,
      "status": "active",
      "matchIds": [
       "m_923qmzpw9s6",
-      "m_b2hdt8rbv48"
+      "m_b2hdt8rbv48",
+      "m_ozigng8yxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8471,11 +8513,12 @@
      "name": "Olympiacos",
      "seed": 44,
      "wins": 2,
-     "losses": 0,
+     "losses": 1,
      "status": "active",
      "matchIds": [
       "m_12r7qw4w9s6",
-      "m_1vc4wu0bv48"
+      "m_1vc4wu0bv48",
+      "m_0p7c0u3yxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8486,12 +8529,13 @@
      "id": "team_85fz9lfaq5u",
      "name": "Olympique de Marseille",
      "seed": 45,
-     "wins": 1,
+     "wins": 2,
      "losses": 1,
      "status": "active",
      "matchIds": [
       "m_mp3hov4w9s6",
-      "m_9ugvf4gbv48"
+      "m_9ugvf4gbv48",
+      "m_p02aoh8yxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8503,11 +8547,12 @@
      "name": "Olympique Lyonnais",
      "seed": 46,
      "wins": 2,
-     "losses": 0,
+     "losses": 1,
      "status": "active",
      "matchIds": [
       "m_0u7s5vsw9s6",
-      "m_w24lo2tbv48"
+      "m_w24lo2tbv48",
+      "m_nyohh7syxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8519,11 +8564,12 @@
      "name": "Paris FC",
      "seed": 47,
      "wins": 1,
-     "losses": 1,
+     "losses": 2,
      "status": "active",
      "matchIds": [
       "m_soxevodw9s6",
-      "m_3x2k631bv48"
+      "m_3x2k631bv48",
+      "m_pys4mmlyxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8550,12 +8596,13 @@
      "id": "team_3bzkd66aq5u",
      "name": "PSV",
      "seed": 49,
-     "wins": 0,
+     "wins": 1,
      "losses": 2,
      "status": "active",
      "matchIds": [
       "m_a6m9379w9s6",
-      "m_cev77hjbv48"
+      "m_cev77hjbv48",
+      "m_7xh38wyyxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8567,11 +8614,12 @@
      "name": "Rayo Vallecano",
      "seed": 50,
      "wins": 0,
-     "losses": 2,
-     "status": "active",
+     "losses": 3,
+     "status": "eliminated",
      "matchIds": [
       "m_a9kdx4sw9s6",
-      "m_rrqgdtkbv48"
+      "m_rrqgdtkbv48",
+      "m_t5wtre4yxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8583,11 +8631,12 @@
      "name": "RB Leipzig",
      "seed": 51,
      "wins": 1,
-     "losses": 1,
+     "losses": 2,
      "status": "active",
      "matchIds": [
       "m_pscbbt1w9s6",
-      "m_i8s1kzdbv48"
+      "m_i8s1kzdbv48",
+      "m_jpvnqdeyxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8599,11 +8648,12 @@
      "name": "RC Celta de Vigo",
      "seed": 52,
      "wins": 0,
-     "losses": 2,
-     "status": "active",
+     "losses": 3,
+     "status": "eliminated",
      "matchIds": [
       "m_hkaaf3kw9s6",
-      "m_r8r0cjmbv48"
+      "m_r8r0cjmbv48",
+      "m_5hrb4zyyxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8614,12 +8664,13 @@
      "id": "team_y926r5paq5u",
      "name": "RC Lens",
      "seed": 53,
-     "wins": 0,
+     "wins": 1,
      "losses": 2,
      "status": "active",
      "matchIds": [
       "m_vvafpv7w9s6",
-      "m_tpsv238bv48"
+      "m_tpsv238bv48",
+      "m_72shu8iyxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8631,11 +8682,12 @@
      "name": "Real Betis Balompié",
      "seed": 54,
      "wins": 1,
-     "losses": 1,
+     "losses": 2,
      "status": "active",
      "matchIds": [
       "m_5yqivqow9s6",
-      "m_r8r0cjmbv48"
+      "m_r8r0cjmbv48",
+      "m_dye9zneyxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8646,12 +8698,13 @@
      "id": "team_vohmfvdaq5u",
      "name": "Real Madrid",
      "seed": 55,
-     "wins": 2,
+     "wins": 3,
      "losses": 0,
-     "status": "active",
+     "status": "qualified",
      "matchIds": [
       "m_gxfq9a3w9s6",
-      "m_bx14ctqbv48"
+      "m_bx14ctqbv48",
+      "m_5hvid8kyxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8662,12 +8715,13 @@
      "id": "team_cdf230jaq5u",
      "name": "Real Sociedad",
      "seed": 56,
-     "wins": 0,
+     "wins": 1,
      "losses": 2,
      "status": "active",
      "matchIds": [
       "m_mp3hov4w9s6",
-      "m_hgfoxwubv48"
+      "m_hgfoxwubv48",
+      "m_l59d34lyxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8679,11 +8733,12 @@
      "name": "Roma",
      "seed": 57,
      "wins": 1,
-     "losses": 1,
+     "losses": 2,
      "status": "active",
      "matchIds": [
       "m_soxevodw9s6",
-      "m_62nmfjrbv48"
+      "m_62nmfjrbv48",
+      "m_llh2m9nyxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8695,11 +8750,12 @@
      "name": "Sporting CP",
      "seed": 58,
      "wins": 1,
-     "losses": 1,
+     "losses": 2,
      "status": "active",
      "matchIds": [
       "m_mhg3hxew9s6",
-      "m_qk34n4lbv48"
+      "m_qk34n4lbv48",
+      "m_ovj8t7uyxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8711,11 +8767,12 @@
      "name": "Sunderland",
      "seed": 59,
      "wins": 0,
-     "losses": 2,
-     "status": "active",
+     "losses": 3,
+     "status": "eliminated",
      "matchIds": [
       "m_e4vreeew9s5",
-      "m_i8s1kzdbv48"
+      "m_i8s1kzdbv48",
+      "m_7xh38wyyxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8726,12 +8783,13 @@
      "id": "team_7r2s5smaq5u",
      "name": "Tottenham Hotspur",
      "seed": 60,
-     "wins": 2,
+     "wins": 3,
      "losses": 0,
-     "status": "active",
+     "status": "qualified",
      "matchIds": [
       "m_a2q0rpww9s6",
-      "m_hg7x3ppbv48"
+      "m_hg7x3ppbv48",
+      "m_b82fh93yxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8743,11 +8801,12 @@
      "name": "TSG 1899 Hoffenheim",
      "seed": 61,
      "wins": 0,
-     "losses": 2,
-     "status": "active",
+     "losses": 3,
+     "status": "eliminated",
      "matchIds": [
       "m_vq26jxdw9s6",
-      "m_nd72f2lbv48"
+      "m_nd72f2lbv48",
+      "m_onuopceyxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8774,12 +8833,13 @@
      "id": "team_pxxfjovaq5u",
      "name": "Villarreal CF",
      "seed": 63,
-     "wins": 0,
+     "wins": 1,
      "losses": 2,
      "status": "active",
      "matchIds": [
       "m_mhg3hxew9s6",
-      "m_ypku87wbv48"
+      "m_ypku87wbv48",
+      "m_lsfwev7yxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -25624,68 +25684,80 @@
        "basket": "2-0",
        "team1": "team_kcqaunaaq5u",
        "team2": "team_7r2s5smaq5u",
-       "winner": null,
-       "score1": null,
-       "score2": null,
+       "winner": "team_7r2s5smaq5u",
+       "score1": 0,
+       "score2": 1,
        "pen1": null,
        "pen2": null,
        "yellow1": 0,
        "red1": 0,
        "yellow2": 0,
        "red2": 0,
-       "status": "pending",
-       "createdAt": "2026-12-13T20:07:09.922Z"
+       "status": "complete",
+       "createdAt": "2026-12-13T20:07:09.922Z",
+       "playerStats1": [],
+       "playerStats2": [],
+       "completedAt": "2026-12-15T21:36:46.428Z"
       },
       {
        "id": "m_4wosj2tyxya",
        "basket": "2-0",
        "team1": "team_3hiejxaaq5u",
        "team2": "team_i05vp4qaq5u",
-       "winner": null,
-       "score1": null,
-       "score2": null,
+       "winner": "team_3hiejxaaq5u",
+       "score1": 2,
+       "score2": 0,
        "pen1": null,
        "pen2": null,
        "yellow1": 0,
        "red1": 0,
        "yellow2": 0,
        "red2": 0,
-       "status": "pending",
-       "createdAt": "2026-12-13T20:07:09.922Z"
+       "status": "complete",
+       "createdAt": "2026-12-13T20:07:09.922Z",
+       "playerStats1": [],
+       "playerStats2": [],
+       "completedAt": "2026-12-15T21:36:46.635Z"
       },
       {
        "id": "m_0p7c0u3yxya",
        "basket": "2-0",
        "team1": "team_1kotvziaq5u",
        "team2": "team_q9a7yysaq5u",
-       "winner": null,
-       "score1": null,
-       "score2": null,
+       "winner": "team_1kotvziaq5u",
+       "score1": 3,
+       "score2": 1,
        "pen1": null,
        "pen2": null,
        "yellow1": 0,
        "red1": 0,
        "yellow2": 0,
        "red2": 0,
-       "status": "pending",
-       "createdAt": "2026-12-13T20:07:09.922Z"
+       "status": "complete",
+       "createdAt": "2026-12-13T20:07:09.922Z",
+       "playerStats1": [],
+       "playerStats2": [],
+       "completedAt": "2026-12-15T21:36:46.950Z"
       },
       {
        "id": "m_5eorc9syxya",
        "basket": "2-0",
        "team1": "team_3zmiqr2aq5u",
        "team2": "team_vcg8kzaaq5u",
-       "winner": null,
-       "score1": null,
-       "score2": null,
+       "winner": "team_3zmiqr2aq5u",
+       "score1": 3,
+       "score2": 2,
        "pen1": null,
        "pen2": null,
        "yellow1": 0,
        "red1": 0,
        "yellow2": 0,
        "red2": 0,
-       "status": "pending",
-       "createdAt": "2026-12-13T20:07:09.922Z"
+       "status": "complete",
+       "createdAt": "2026-12-13T20:07:09.922Z",
+       "playerStats1": [],
+       "playerStats2": [],
+       "completedAt": "2026-12-15T21:36:47.282Z"
       },
       {
        "id": "m_0ivgoswyxya",
@@ -25702,58 +25774,69 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-13T20:07:09.922Z"
+       "createdAt": "2026-12-13T20:07:09.922Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_nyohh7syxya",
        "basket": "2-0",
        "team1": "team_clinaaraq5u",
        "team2": "team_zij0g7caq5u",
-       "winner": null,
-       "score1": null,
-       "score2": null,
+       "winner": "team_zij0g7caq5u",
+       "score1": 0,
+       "score2": 2,
        "pen1": null,
        "pen2": null,
        "yellow1": 0,
        "red1": 0,
        "yellow2": 0,
        "red2": 0,
-       "status": "pending",
-       "createdAt": "2026-12-13T20:07:09.922Z"
+       "status": "complete",
+       "createdAt": "2026-12-13T20:07:09.922Z",
+       "playerStats1": [],
+       "playerStats2": [],
+       "completedAt": "2026-12-15T21:36:47.619Z"
       },
       {
        "id": "m_5hvid8kyxya",
        "basket": "2-0",
        "team1": "team_pjx4pk2aq5u",
        "team2": "team_vohmfvdaq5u",
-       "winner": null,
-       "score1": null,
-       "score2": null,
+       "winner": "team_vohmfvdaq5u",
+       "score1": 0,
+       "score2": 5,
        "pen1": null,
        "pen2": null,
        "yellow1": 0,
        "red1": 0,
        "yellow2": 0,
        "red2": 0,
-       "status": "pending",
-       "createdAt": "2026-12-13T20:07:09.922Z"
+       "status": "complete",
+       "createdAt": "2026-12-13T20:07:09.922Z",
+       "playerStats1": [],
+       "playerStats2": [],
+       "completedAt": "2026-12-15T21:36:47.936Z"
       },
       {
        "id": "m_t9i3s54yxya",
        "basket": "2-0",
        "team1": "team_9n321vyaq5u",
        "team2": "team_hwswebnaq5u",
-       "winner": null,
-       "score1": null,
-       "score2": null,
+       "winner": "team_9n321vyaq5u",
+       "score1": 3,
+       "score2": 0,
        "pen1": null,
        "pen2": null,
        "yellow1": 0,
        "red1": 0,
        "yellow2": 0,
        "red2": 0,
-       "status": "pending",
-       "createdAt": "2026-12-13T20:07:09.922Z"
+       "status": "complete",
+       "createdAt": "2026-12-13T20:07:09.922Z",
+       "playerStats1": [],
+       "playerStats2": [],
+       "completedAt": "2026-12-15T21:36:48.250Z"
       },
       {
        "id": "m_is5ayg9yxya",
@@ -25770,398 +25853,469 @@
        "yellow2": 0,
        "red2": 0,
        "status": "pending",
-       "createdAt": "2026-12-13T20:07:09.922Z"
+       "createdAt": "2026-12-13T20:07:09.922Z",
+       "playerStats1": [],
+       "playerStats2": []
       },
       {
        "id": "m_ozigng8yxya",
        "basket": "1-1",
        "team1": "team_2iwy8zuaq5u",
        "team2": "team_wn2wqbaaq5u",
-       "winner": null,
-       "score1": null,
-       "score2": null,
+       "winner": "team_wn2wqbaaq5u",
+       "score1": 0,
+       "score2": 1,
        "pen1": null,
        "pen2": null,
        "yellow1": 0,
        "red1": 0,
        "yellow2": 0,
        "red2": 0,
-       "status": "pending",
-       "createdAt": "2026-12-13T20:07:09.922Z"
+       "status": "complete",
+       "createdAt": "2026-12-13T20:07:09.922Z",
+       "playerStats1": [],
+       "playerStats2": [],
+       "completedAt": "2026-12-15T21:36:48.460Z"
       },
       {
        "id": "m_8l7xjz6yxya",
        "basket": "1-1",
        "team1": "team_7oym4ojaq5u",
        "team2": "team_g54scydaq5u",
-       "winner": null,
-       "score1": null,
-       "score2": null,
+       "winner": "team_g54scydaq5u",
+       "score1": 1,
+       "score2": 4,
        "pen1": null,
        "pen2": null,
        "yellow1": 0,
        "red1": 0,
        "yellow2": 0,
        "red2": 0,
-       "status": "pending",
-       "createdAt": "2026-12-13T20:07:09.922Z"
+       "status": "complete",
+       "createdAt": "2026-12-13T20:07:09.922Z",
+       "playerStats1": [],
+       "playerStats2": [],
+       "completedAt": "2026-12-15T21:36:48.682Z"
       },
       {
        "id": "m_llh2m9nyxya",
        "basket": "1-1",
        "team1": "team_z92yhy7aq5u",
        "team2": "team_abykn67aq5u",
-       "winner": null,
-       "score1": null,
-       "score2": null,
+       "winner": "team_abykn67aq5u",
+       "score1": 1,
+       "score2": 2,
        "pen1": null,
        "pen2": null,
        "yellow1": 0,
        "red1": 0,
        "yellow2": 0,
        "red2": 0,
-       "status": "pending",
-       "createdAt": "2026-12-13T20:07:09.922Z"
+       "status": "complete",
+       "createdAt": "2026-12-13T20:07:09.922Z",
+       "playerStats1": [],
+       "playerStats2": [],
+       "completedAt": "2026-12-15T21:36:49.030Z"
       },
       {
        "id": "m_p02aoh8yxya",
        "basket": "1-1",
        "team1": "team_vnexn7cgh4x",
        "team2": "team_85fz9lfaq5u",
-       "winner": null,
-       "score1": null,
-       "score2": null,
+       "winner": "team_85fz9lfaq5u",
+       "score1": 1,
+       "score2": 2,
        "pen1": null,
        "pen2": null,
        "yellow1": 0,
        "red1": 0,
        "yellow2": 0,
        "red2": 0,
-       "status": "pending",
-       "createdAt": "2026-12-13T20:07:09.922Z"
+       "status": "complete",
+       "createdAt": "2026-12-13T20:07:09.922Z",
+       "playerStats1": [],
+       "playerStats2": [],
+       "completedAt": "2026-12-15T21:36:49.276Z"
       },
       {
        "id": "m_wlj3ic5yxya",
        "basket": "1-1",
        "team1": "team_ndd4v7taq5u",
        "team2": "team_jtsl84zaq5u",
-       "winner": null,
-       "score1": null,
-       "score2": null,
+       "winner": "team_jtsl84zaq5u",
+       "score1": 1,
+       "score2": 2,
        "pen1": null,
        "pen2": null,
        "yellow1": 0,
        "red1": 0,
        "yellow2": 0,
        "red2": 0,
-       "status": "pending",
-       "createdAt": "2026-12-13T20:07:09.922Z"
+       "status": "complete",
+       "createdAt": "2026-12-13T20:07:09.922Z",
+       "playerStats1": [],
+       "playerStats2": [],
+       "completedAt": "2026-12-15T21:36:49.647Z"
       },
       {
        "id": "m_v7ri1s5yxya",
        "basket": "1-1",
        "team1": "team_chkbw5xaq5u",
        "team2": "team_xvyg6e9aq5u",
-       "winner": null,
-       "score1": null,
-       "score2": null,
+       "winner": "team_chkbw5xaq5u",
+       "score1": 4,
+       "score2": 2,
        "pen1": null,
        "pen2": null,
        "yellow1": 0,
        "red1": 0,
        "yellow2": 0,
        "red2": 0,
-       "status": "pending",
-       "createdAt": "2026-12-13T20:07:09.922Z"
+       "status": "complete",
+       "createdAt": "2026-12-13T20:07:09.922Z",
+       "playerStats1": [],
+       "playerStats2": [],
+       "completedAt": "2026-12-15T21:36:49.912Z"
       },
       {
        "id": "m_3ekzmcsyxya",
        "basket": "1-1",
        "team1": "team_9sv2eslaq5u",
        "team2": "team_dj9mgtxaq5u",
-       "winner": null,
-       "score1": null,
-       "score2": null,
+       "winner": "team_9sv2eslaq5u",
+       "score1": 3,
+       "score2": 2,
        "pen1": null,
        "pen2": null,
        "yellow1": 0,
        "red1": 0,
        "yellow2": 0,
        "red2": 0,
-       "status": "pending",
-       "createdAt": "2026-12-13T20:07:09.922Z"
+       "status": "complete",
+       "createdAt": "2026-12-13T20:07:09.922Z",
+       "playerStats1": [],
+       "playerStats2": [],
+       "completedAt": "2026-12-15T21:36:50.148Z"
       },
       {
        "id": "m_8bgqu9tyxya",
        "basket": "1-1",
        "team1": "team_9smjdduaq5u",
        "team2": "team_sho733xaq5u",
-       "winner": null,
-       "score1": null,
-       "score2": null,
+       "winner": "team_9smjdduaq5u",
+       "score1": 3,
+       "score2": 2,
        "pen1": null,
        "pen2": null,
        "yellow1": 0,
        "red1": 0,
        "yellow2": 0,
        "red2": 0,
-       "status": "pending",
-       "createdAt": "2026-12-13T20:07:09.922Z"
+       "status": "complete",
+       "createdAt": "2026-12-13T20:07:09.922Z",
+       "playerStats1": [],
+       "playerStats2": [],
+       "completedAt": "2026-12-15T21:36:50.432Z"
       },
       {
        "id": "m_y7ilzpiyxya",
        "basket": "1-1",
        "team1": "team_zq8ttpiaq5u",
        "team2": "team_f5cv0u5aq5u",
-       "winner": null,
-       "score1": null,
-       "score2": null,
+       "winner": "team_zq8ttpiaq5u",
+       "score1": 2,
+       "score2": 0,
        "pen1": null,
        "pen2": null,
        "yellow1": 0,
        "red1": 0,
        "yellow2": 0,
        "red2": 0,
-       "status": "pending",
-       "createdAt": "2026-12-13T20:07:09.922Z"
+       "status": "complete",
+       "createdAt": "2026-12-13T20:07:09.922Z",
+       "playerStats1": [],
+       "playerStats2": [],
+       "completedAt": "2026-12-15T21:36:50.670Z"
       },
       {
        "id": "m_96u1rc3yxya",
        "basket": "1-1",
        "team1": "team_bd3mrzqaq5u",
        "team2": "team_9ciy8wdaq5u",
-       "winner": null,
-       "score1": null,
-       "score2": null,
+       "winner": "team_9ciy8wdaq5u",
+       "score1": 0,
+       "score2": 1,
        "pen1": null,
        "pen2": null,
        "yellow1": 0,
        "red1": 0,
        "yellow2": 0,
        "red2": 0,
-       "status": "pending",
-       "createdAt": "2026-12-13T20:07:09.922Z"
+       "status": "complete",
+       "createdAt": "2026-12-13T20:07:09.922Z",
+       "playerStats1": [],
+       "playerStats2": [],
+       "completedAt": "2026-12-15T21:36:50.889Z"
       },
       {
        "id": "m_jpvnqdeyxya",
        "basket": "1-1",
        "team1": "team_pf3dbw7aq5u",
        "team2": "team_1zfkse4gh4x",
-       "winner": null,
-       "score1": null,
-       "score2": null,
+       "winner": "team_1zfkse4gh4x",
+       "score1": 0,
+       "score2": 1,
        "pen1": null,
        "pen2": null,
        "yellow1": 0,
        "red1": 0,
        "yellow2": 0,
        "red2": 0,
-       "status": "pending",
-       "createdAt": "2026-12-13T20:07:09.922Z"
+       "status": "complete",
+       "createdAt": "2026-12-13T20:07:09.922Z",
+       "playerStats1": [],
+       "playerStats2": [],
+       "completedAt": "2026-12-15T21:36:51.098Z"
       },
       {
        "id": "m_dye9zneyxya",
        "basket": "1-1",
        "team1": "team_2kebp2baq5u",
        "team2": "team_d90gm6xaq5u",
-       "winner": null,
-       "score1": null,
-       "score2": null,
+       "winner": "team_d90gm6xaq5u",
+       "score1": 1,
+       "score2": 2,
        "pen1": null,
        "pen2": null,
        "yellow1": 0,
        "red1": 0,
        "yellow2": 0,
        "red2": 0,
-       "status": "pending",
-       "createdAt": "2026-12-13T20:07:09.922Z"
+       "status": "complete",
+       "createdAt": "2026-12-13T20:07:09.922Z",
+       "playerStats1": [],
+       "playerStats2": [],
+       "completedAt": "2026-12-15T21:36:51.394Z"
       },
       {
        "id": "m_fog46e4yxya",
        "basket": "1-1",
        "team1": "team_qt86i8zaq5u",
        "team2": "team_ghl009iaq5u",
-       "winner": null,
-       "score1": null,
-       "score2": null,
+       "winner": "team_ghl009iaq5u",
+       "score1": 2,
+       "score2": 3,
        "pen1": null,
        "pen2": null,
        "yellow1": 0,
        "red1": 0,
        "yellow2": 0,
        "red2": 0,
-       "status": "pending",
-       "createdAt": "2026-12-13T20:07:09.922Z"
+       "status": "complete",
+       "createdAt": "2026-12-13T20:07:09.922Z",
+       "playerStats1": [],
+       "playerStats2": [],
+       "completedAt": "2026-12-15T21:36:51.743Z"
       },
       {
        "id": "m_ovj8t7uyxya",
        "basket": "1-1",
        "team1": "team_kl8vbp7aq5u",
        "team2": "team_pxd9dyvgh4x",
-       "winner": null,
-       "score1": null,
-       "score2": null,
+       "winner": "team_pxd9dyvgh4x",
+       "score1": 0,
+       "score2": 3,
        "pen1": null,
        "pen2": null,
        "yellow1": 0,
        "red1": 0,
        "yellow2": 0,
        "red2": 0,
-       "status": "pending",
-       "createdAt": "2026-12-13T20:07:09.922Z"
+       "status": "complete",
+       "createdAt": "2026-12-13T20:07:09.922Z",
+       "playerStats1": [],
+       "playerStats2": [],
+       "completedAt": "2026-12-15T21:36:51.995Z"
       },
       {
        "id": "m_pys4mmlyxya",
        "basket": "1-1",
        "team1": "team_6lwpj1faq5u",
        "team2": "team_e58xf75aq5u",
-       "winner": null,
-       "score1": null,
-       "score2": null,
+       "winner": "team_e58xf75aq5u",
+       "score1": 1,
+       "score2": 3,
        "pen1": null,
        "pen2": null,
        "yellow1": 0,
        "red1": 0,
        "yellow2": 0,
        "red2": 0,
-       "status": "pending",
-       "createdAt": "2026-12-13T20:07:09.922Z"
+       "status": "complete",
+       "createdAt": "2026-12-13T20:07:09.922Z",
+       "playerStats1": [],
+       "playerStats2": [],
+       "completedAt": "2026-12-15T21:36:52.294Z"
       },
       {
        "id": "m_onuopceyxya",
        "basket": "0-2",
        "team1": "team_df25ri0aq5u",
        "team2": "team_axnwlhjaq5u",
-       "winner": null,
-       "score1": null,
-       "score2": null,
+       "winner": "team_df25ri0aq5u",
+       "score1": 3,
+       "score2": 1,
        "pen1": null,
        "pen2": null,
        "yellow1": 0,
        "red1": 0,
        "yellow2": 0,
        "red2": 0,
-       "status": "pending",
-       "createdAt": "2026-12-13T20:07:09.922Z"
+       "status": "complete",
+       "createdAt": "2026-12-13T20:07:09.922Z",
+       "playerStats1": [],
+       "playerStats2": [],
+       "completedAt": "2026-12-15T21:36:52.530Z"
       },
       {
        "id": "m_t5wtre4yxya",
        "basket": "0-2",
        "team1": "team_cs9up2laq5u",
        "team2": "team_k76xr0saq5u",
-       "winner": null,
-       "score1": null,
-       "score2": null,
+       "winner": "team_k76xr0saq5u",
+       "score1": 1,
+       "score2": 2,
        "pen1": null,
        "pen2": null,
        "yellow1": 0,
        "red1": 0,
        "yellow2": 0,
        "red2": 0,
-       "status": "pending",
-       "createdAt": "2026-12-13T20:07:09.922Z"
+       "status": "complete",
+       "createdAt": "2026-12-13T20:07:09.922Z",
+       "playerStats1": [],
+       "playerStats2": [],
+       "completedAt": "2026-12-15T21:36:52.754Z"
       },
       {
        "id": "m_l59d34lyxya",
        "basket": "0-2",
        "team1": "team_01m7xpqaq5u",
        "team2": "team_cdf230jaq5u",
-       "winner": null,
-       "score1": null,
-       "score2": null,
+       "winner": "team_cdf230jaq5u",
+       "score1": 0,
+       "score2": 3,
        "pen1": null,
        "pen2": null,
        "yellow1": 0,
        "red1": 0,
        "yellow2": 0,
        "red2": 0,
-       "status": "pending",
-       "createdAt": "2026-12-13T20:07:09.922Z"
+       "status": "complete",
+       "createdAt": "2026-12-13T20:07:09.922Z",
+       "playerStats1": [],
+       "playerStats2": [],
+       "completedAt": "2026-12-15T21:36:52.971Z"
       },
       {
        "id": "m_5hrb4zyyxya",
        "basket": "0-2",
        "team1": "team_2yjlufbaq5u",
        "team2": "team_3eajqjoaq5u",
-       "winner": null,
-       "score1": null,
-       "score2": null,
+       "winner": "team_2yjlufbaq5u",
+       "score1": 2,
+       "score2": 1,
        "pen1": null,
        "pen2": null,
        "yellow1": 0,
        "red1": 0,
        "yellow2": 0,
        "red2": 0,
-       "status": "pending",
-       "createdAt": "2026-12-13T20:07:09.922Z"
+       "status": "complete",
+       "createdAt": "2026-12-13T20:07:09.922Z",
+       "playerStats1": [],
+       "playerStats2": [],
+       "completedAt": "2026-12-15T21:36:53.207Z"
       },
       {
        "id": "m_7xh38wyyxya",
        "basket": "0-2",
        "team1": "team_cq7rcy8aq5u",
        "team2": "team_3bzkd66aq5u",
-       "winner": null,
-       "score1": null,
-       "score2": null,
+       "winner": "team_3bzkd66aq5u",
+       "score1": 0,
+       "score2": 1,
        "pen1": null,
        "pen2": null,
        "yellow1": 0,
        "red1": 0,
        "yellow2": 0,
        "red2": 0,
-       "status": "pending",
-       "createdAt": "2026-12-13T20:07:09.922Z"
+       "status": "complete",
+       "createdAt": "2026-12-13T20:07:09.922Z",
+       "playerStats1": [],
+       "playerStats2": [],
+       "completedAt": "2026-12-15T21:36:53.440Z"
       },
       {
        "id": "m_72shu8iyxya",
        "basket": "0-2",
        "team1": "team_z8l23vqaq5u",
        "team2": "team_y926r5paq5u",
-       "winner": null,
-       "score1": null,
-       "score2": null,
+       "winner": "team_y926r5paq5u",
+       "score1": 2,
+       "score2": 4,
        "pen1": null,
        "pen2": null,
        "yellow1": 0,
        "red1": 0,
        "yellow2": 0,
        "red2": 0,
-       "status": "pending",
-       "createdAt": "2026-12-13T20:07:09.922Z"
+       "status": "complete",
+       "createdAt": "2026-12-13T20:07:09.922Z",
+       "playerStats1": [],
+       "playerStats2": [],
+       "completedAt": "2026-12-15T21:36:53.660Z"
       },
       {
        "id": "m_s5ou9tiyxya",
        "basket": "0-2",
        "team1": "team_suk2raeaq5u",
        "team2": "team_pghfyiqgh4x",
-       "winner": null,
-       "score1": null,
-       "score2": null,
+       "winner": "team_suk2raeaq5u",
+       "score1": 2,
+       "score2": 1,
        "pen1": null,
        "pen2": null,
        "yellow1": 0,
        "red1": 0,
        "yellow2": 0,
        "red2": 0,
-       "status": "pending",
-       "createdAt": "2026-12-13T20:07:09.922Z"
+       "status": "complete",
+       "createdAt": "2026-12-13T20:07:09.922Z",
+       "playerStats1": [],
+       "playerStats2": [],
+       "completedAt": "2026-12-15T21:36:53.914Z"
       },
       {
        "id": "m_lsfwev7yxya",
        "basket": "0-2",
        "team1": "team_pxxfjovaq5u",
        "team2": "team_ybxbm5xaq5u",
-       "winner": null,
-       "score1": null,
-       "score2": null,
+       "winner": "team_pxxfjovaq5u",
+       "score1": 1,
+       "score2": 0,
        "pen1": null,
        "pen2": null,
        "yellow1": 0,
        "red1": 0,
        "yellow2": 0,
        "red2": 0,
-       "status": "pending",
-       "createdAt": "2026-12-13T20:07:09.922Z"
+       "status": "complete",
+       "createdAt": "2026-12-13T20:07:09.922Z",
+       "playerStats1": [],
+       "playerStats2": [],
+       "completedAt": "2026-12-15T21:36:54.150Z"
       }
      ],
      "completedAt": null
@@ -26899,6 +27053,16 @@
    "player_epjubjplysl|b30|t:t_pw30iyagksb": {
     "at": "2026-12-13T21:13:45.754Z",
     "tid": "t_pw30iyagksb",
+    "mid": null
+   },
+   "player_epjubjplysl|b19|m:t_pw30iyagksb:m_5hvid8kyxya": {
+    "at": "2026-12-15T21:36:48.152Z",
+    "tid": "t_pw30iyagksb",
+    "mid": "m_5hvid8kyxya"
+   },
+   "player_epjubjplysl|b20|a": {
+    "at": "2026-12-15T21:36:48.152Z",
+    "tid": null,
     "mid": null
    }
   },
