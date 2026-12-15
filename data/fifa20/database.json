@@ -7774,7 +7774,7 @@
    "format": "swiss",
    "teamType": "club",
    "createdAt": "2026-12-11T17:57:34.139Z",
-   "updatedAt": "2026-12-15T21:36:54.353Z",
+   "updatedAt": "2026-12-15T21:38:56.153Z",
    "status": "active",
    "activeRound": 1,
    "teams": [
@@ -8157,11 +8157,12 @@
      "name": "Crystal Palace",
      "seed": 23,
      "wins": 2,
-     "losses": 0,
+     "losses": 1,
      "status": "active",
      "matchIds": [
       "m_4tp2fqlw9s6",
-      "m_dawqtjebv48"
+      "m_dawqtjebv48",
+      "m_0ivgoswyxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8580,12 +8581,13 @@
      "id": "team_evd17b4aq5u",
      "name": "Paris Saint-Germain",
      "seed": 48,
-     "wins": 2,
+     "wins": 3,
      "losses": 0,
-     "status": "active",
+     "status": "qualified",
      "matchIds": [
       "m_z2q8widw9s6",
-      "m_62nmfjrbv48"
+      "m_62nmfjrbv48",
+      "m_0ivgoswyxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8818,11 +8820,12 @@
      "name": "VfB Stuttgart",
      "seed": 62,
      "wins": 1,
-     "losses": 1,
+     "losses": 2,
      "status": "active",
      "matchIds": [
       "m_bt2z5r4w9s6",
-      "m_u99y1tzbv48"
+      "m_u99y1tzbv48",
+      "m_is5ayg9yxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -8850,12 +8853,13 @@
      "id": "team_4c4qr6raq5u",
      "name": "West Ham United",
      "seed": 64,
-     "wins": 1,
+     "wins": 2,
      "losses": 1,
      "status": "active",
      "matchIds": [
       "m_673mephw9s6",
-      "m_im71mm0bv48"
+      "m_im71mm0bv48",
+      "m_is5ayg9yxya"
      ],
      "playoffMatchIds": [],
      "eligible": true,
@@ -25697,7 +25701,7 @@
        "createdAt": "2026-12-13T20:07:09.922Z",
        "playerStats1": [],
        "playerStats2": [],
-       "completedAt": "2026-12-15T21:36:46.428Z"
+       "completedAt": "2026-12-15T21:38:48.086Z"
       },
       {
        "id": "m_4wosj2tyxya",
@@ -25717,7 +25721,7 @@
        "createdAt": "2026-12-13T20:07:09.922Z",
        "playerStats1": [],
        "playerStats2": [],
-       "completedAt": "2026-12-15T21:36:46.635Z"
+       "completedAt": "2026-12-15T21:38:48.218Z"
       },
       {
        "id": "m_0p7c0u3yxya",
@@ -25737,7 +25741,7 @@
        "createdAt": "2026-12-13T20:07:09.922Z",
        "playerStats1": [],
        "playerStats2": [],
-       "completedAt": "2026-12-15T21:36:46.950Z"
+       "completedAt": "2026-12-15T21:38:48.514Z"
       },
       {
        "id": "m_5eorc9syxya",
@@ -25757,26 +25761,27 @@
        "createdAt": "2026-12-13T20:07:09.922Z",
        "playerStats1": [],
        "playerStats2": [],
-       "completedAt": "2026-12-15T21:36:47.282Z"
+       "completedAt": "2026-12-15T21:38:48.821Z"
       },
       {
        "id": "m_0ivgoswyxya",
        "basket": "2-0",
        "team1": "team_evd17b4aq5u",
        "team2": "team_qmqp3bzaq5u",
-       "winner": null,
-       "score1": null,
-       "score2": null,
-       "pen1": null,
-       "pen2": null,
+       "winner": "team_evd17b4aq5u",
+       "score1": 2,
+       "score2": 2,
+       "pen1": 5,
+       "pen2": 3,
        "yellow1": 0,
        "red1": 0,
        "yellow2": 0,
        "red2": 0,
-       "status": "pending",
+       "status": "complete",
        "createdAt": "2026-12-13T20:07:09.922Z",
        "playerStats1": [],
-       "playerStats2": []
+       "playerStats2": [],
+       "completedAt": "2026-12-15T21:38:49.076Z"
       },
       {
        "id": "m_nyohh7syxya",
@@ -25796,7 +25801,7 @@
        "createdAt": "2026-12-13T20:07:09.922Z",
        "playerStats1": [],
        "playerStats2": [],
-       "completedAt": "2026-12-15T21:36:47.619Z"
+       "completedAt": "2026-12-15T21:38:49.320Z"
       },
       {
        "id": "m_5hvid8kyxya",
@@ -25816,7 +25821,7 @@
        "createdAt": "2026-12-13T20:07:09.922Z",
        "playerStats1": [],
        "playerStats2": [],
-       "completedAt": "2026-12-15T21:36:47.936Z"
+       "completedAt": "2026-12-15T21:38:49.598Z"
       },
       {
        "id": "m_t9i3s54yxya",
@@ -25836,26 +25841,27 @@
        "createdAt": "2026-12-13T20:07:09.922Z",
        "playerStats1": [],
        "playerStats2": [],
-       "completedAt": "2026-12-15T21:36:48.250Z"
+       "completedAt": "2026-12-15T21:38:49.914Z"
       },
       {
        "id": "m_is5ayg9yxya",
        "basket": "1-1",
        "team1": "team_4c4qr6raq5u",
        "team2": "team_fbs7jk6aq5u",
-       "winner": null,
-       "score1": null,
-       "score2": null,
-       "pen1": null,
-       "pen2": null,
+       "winner": "team_4c4qr6raq5u",
+       "score1": 1,
+       "score2": 1,
+       "pen1": 4,
+       "pen2": 3,
        "yellow1": 0,
        "red1": 0,
        "yellow2": 0,
        "red2": 0,
-       "status": "pending",
+       "status": "complete",
        "createdAt": "2026-12-13T20:07:09.922Z",
        "playerStats1": [],
-       "playerStats2": []
+       "playerStats2": [],
+       "completedAt": "2026-12-15T21:38:50.181Z"
       },
       {
        "id": "m_ozigng8yxya",
@@ -25875,7 +25881,7 @@
        "createdAt": "2026-12-13T20:07:09.922Z",
        "playerStats1": [],
        "playerStats2": [],
-       "completedAt": "2026-12-15T21:36:48.460Z"
+       "completedAt": "2026-12-15T21:38:50.398Z"
       },
       {
        "id": "m_8l7xjz6yxya",
@@ -25895,7 +25901,7 @@
        "createdAt": "2026-12-13T20:07:09.922Z",
        "playerStats1": [],
        "playerStats2": [],
-       "completedAt": "2026-12-15T21:36:48.682Z"
+       "completedAt": "2026-12-15T21:38:50.592Z"
       },
       {
        "id": "m_llh2m9nyxya",
@@ -25915,7 +25921,7 @@
        "createdAt": "2026-12-13T20:07:09.922Z",
        "playerStats1": [],
        "playerStats2": [],
-       "completedAt": "2026-12-15T21:36:49.030Z"
+       "completedAt": "2026-12-15T21:38:50.791Z"
       },
       {
        "id": "m_p02aoh8yxya",
@@ -25935,7 +25941,7 @@
        "createdAt": "2026-12-13T20:07:09.922Z",
        "playerStats1": [],
        "playerStats2": [],
-       "completedAt": "2026-12-15T21:36:49.276Z"
+       "completedAt": "2026-12-15T21:38:51.039Z"
       },
       {
        "id": "m_wlj3ic5yxya",
@@ -25955,7 +25961,7 @@
        "createdAt": "2026-12-13T20:07:09.922Z",
        "playerStats1": [],
        "playerStats2": [],
-       "completedAt": "2026-12-15T21:36:49.647Z"
+       "completedAt": "2026-12-15T21:38:51.229Z"
       },
       {
        "id": "m_v7ri1s5yxya",
@@ -25975,7 +25981,7 @@
        "createdAt": "2026-12-13T20:07:09.922Z",
        "playerStats1": [],
        "playerStats2": [],
-       "completedAt": "2026-12-15T21:36:49.912Z"
+       "completedAt": "2026-12-15T21:38:51.500Z"
       },
       {
        "id": "m_3ekzmcsyxya",
@@ -25995,7 +26001,7 @@
        "createdAt": "2026-12-13T20:07:09.922Z",
        "playerStats1": [],
        "playerStats2": [],
-       "completedAt": "2026-12-15T21:36:50.148Z"
+       "completedAt": "2026-12-15T21:38:51.763Z"
       },
       {
        "id": "m_8bgqu9tyxya",
@@ -26015,7 +26021,7 @@
        "createdAt": "2026-12-13T20:07:09.922Z",
        "playerStats1": [],
        "playerStats2": [],
-       "completedAt": "2026-12-15T21:36:50.432Z"
+       "completedAt": "2026-12-15T21:38:52.078Z"
       },
       {
        "id": "m_y7ilzpiyxya",
@@ -26035,7 +26041,7 @@
        "createdAt": "2026-12-13T20:07:09.922Z",
        "playerStats1": [],
        "playerStats2": [],
-       "completedAt": "2026-12-15T21:36:50.670Z"
+       "completedAt": "2026-12-15T21:38:52.381Z"
       },
       {
        "id": "m_96u1rc3yxya",
@@ -26055,7 +26061,7 @@
        "createdAt": "2026-12-13T20:07:09.922Z",
        "playerStats1": [],
        "playerStats2": [],
-       "completedAt": "2026-12-15T21:36:50.889Z"
+       "completedAt": "2026-12-15T21:38:52.730Z"
       },
       {
        "id": "m_jpvnqdeyxya",
@@ -26075,7 +26081,7 @@
        "createdAt": "2026-12-13T20:07:09.922Z",
        "playerStats1": [],
        "playerStats2": [],
-       "completedAt": "2026-12-15T21:36:51.098Z"
+       "completedAt": "2026-12-15T21:38:52.937Z"
       },
       {
        "id": "m_dye9zneyxya",
@@ -26095,7 +26101,7 @@
        "createdAt": "2026-12-13T20:07:09.922Z",
        "playerStats1": [],
        "playerStats2": [],
-       "completedAt": "2026-12-15T21:36:51.394Z"
+       "completedAt": "2026-12-15T21:38:53.229Z"
       },
       {
        "id": "m_fog46e4yxya",
@@ -26115,7 +26121,7 @@
        "createdAt": "2026-12-13T20:07:09.922Z",
        "playerStats1": [],
        "playerStats2": [],
-       "completedAt": "2026-12-15T21:36:51.743Z"
+       "completedAt": "2026-12-15T21:38:53.514Z"
       },
       {
        "id": "m_ovj8t7uyxya",
@@ -26135,7 +26141,7 @@
        "createdAt": "2026-12-13T20:07:09.922Z",
        "playerStats1": [],
        "playerStats2": [],
-       "completedAt": "2026-12-15T21:36:51.995Z"
+       "completedAt": "2026-12-15T21:38:53.765Z"
       },
       {
        "id": "m_pys4mmlyxya",
@@ -26155,7 +26161,7 @@
        "createdAt": "2026-12-13T20:07:09.922Z",
        "playerStats1": [],
        "playerStats2": [],
-       "completedAt": "2026-12-15T21:36:52.294Z"
+       "completedAt": "2026-12-15T21:38:54.048Z"
       },
       {
        "id": "m_onuopceyxya",
@@ -26175,7 +26181,7 @@
        "createdAt": "2026-12-13T20:07:09.922Z",
        "playerStats1": [],
        "playerStats2": [],
-       "completedAt": "2026-12-15T21:36:52.530Z"
+       "completedAt": "2026-12-15T21:38:54.278Z"
       },
       {
        "id": "m_t5wtre4yxya",
@@ -26195,7 +26201,7 @@
        "createdAt": "2026-12-13T20:07:09.922Z",
        "playerStats1": [],
        "playerStats2": [],
-       "completedAt": "2026-12-15T21:36:52.754Z"
+       "completedAt": "2026-12-15T21:38:54.501Z"
       },
       {
        "id": "m_l59d34lyxya",
@@ -26215,7 +26221,7 @@
        "createdAt": "2026-12-13T20:07:09.922Z",
        "playerStats1": [],
        "playerStats2": [],
-       "completedAt": "2026-12-15T21:36:52.971Z"
+       "completedAt": "2026-12-15T21:38:54.800Z"
       },
       {
        "id": "m_5hrb4zyyxya",
@@ -26235,7 +26241,7 @@
        "createdAt": "2026-12-13T20:07:09.922Z",
        "playerStats1": [],
        "playerStats2": [],
-       "completedAt": "2026-12-15T21:36:53.207Z"
+       "completedAt": "2026-12-15T21:38:55.007Z"
       },
       {
        "id": "m_7xh38wyyxya",
@@ -26255,7 +26261,7 @@
        "createdAt": "2026-12-13T20:07:09.922Z",
        "playerStats1": [],
        "playerStats2": [],
-       "completedAt": "2026-12-15T21:36:53.440Z"
+       "completedAt": "2026-12-15T21:38:55.223Z"
       },
       {
        "id": "m_72shu8iyxya",
@@ -26275,7 +26281,7 @@
        "createdAt": "2026-12-13T20:07:09.922Z",
        "playerStats1": [],
        "playerStats2": [],
-       "completedAt": "2026-12-15T21:36:53.660Z"
+       "completedAt": "2026-12-15T21:38:55.475Z"
       },
       {
        "id": "m_s5ou9tiyxya",
@@ -26295,7 +26301,7 @@
        "createdAt": "2026-12-13T20:07:09.922Z",
        "playerStats1": [],
        "playerStats2": [],
-       "completedAt": "2026-12-15T21:36:53.914Z"
+       "completedAt": "2026-12-15T21:38:55.713Z"
       },
       {
        "id": "m_lsfwev7yxya",
@@ -26315,7 +26321,7 @@
        "createdAt": "2026-12-13T20:07:09.922Z",
        "playerStats1": [],
        "playerStats2": [],
-       "completedAt": "2026-12-15T21:36:54.150Z"
+       "completedAt": "2026-12-15T21:38:55.921Z"
       }
      ],
      "completedAt": null
@@ -27056,12 +27062,12 @@
     "mid": null
    },
    "player_epjubjplysl|b19|m:t_pw30iyagksb:m_5hvid8kyxya": {
-    "at": "2026-12-15T21:36:48.152Z",
+    "at": "2026-12-15T21:38:49.778Z",
     "tid": "t_pw30iyagksb",
     "mid": "m_5hvid8kyxya"
    },
    "player_epjubjplysl|b20|a": {
-    "at": "2026-12-15T21:36:48.152Z",
+    "at": "2026-12-15T21:38:49.778Z",
     "tid": null,
     "mid": null
    }
