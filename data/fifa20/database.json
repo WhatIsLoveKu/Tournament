@@ -8376,7 +8376,7 @@
    "format": "swiss",
    "teamType": "club",
    "createdAt": "2026-12-11T17:57:34.139Z",
-   "updatedAt": "2026-12-21T21:04:20.232Z",
+   "updatedAt": "2026-12-21T21:15:58.963Z",
    "status": "active",
    "activeRound": 1,
    "teams": [
@@ -40619,7 +40619,7 @@
        "score2": 3,
        "pen1": null,
        "pen2": null,
-       "yellow1": 1,
+       "yellow1": 0,
        "red1": 0,
        "yellow2": 0,
        "red2": 0,
@@ -40633,15 +40633,6 @@
          "yc": 0,
          "rc": 0,
          "avg": 48,
-         "min": 90
-        },
-        {
-         "fid": "fb_kpghkzxz20a",
-         "gls": 0,
-         "ast": 0,
-         "yc": 1,
-         "rc": 0,
-         "avg": 47,
          "min": 90
         },
         {
