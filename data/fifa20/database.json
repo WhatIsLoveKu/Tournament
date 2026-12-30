@@ -8509,7 +8509,7 @@
    "format": "swiss",
    "teamType": "club",
    "createdAt": "2026-12-11T17:57:34.139Z",
-   "updatedAt": "2026-12-30T11:15:20.681Z",
+   "updatedAt": "2026-12-30T11:17:11.371Z",
    "status": "active",
    "activeRound": 1,
    "teams": [
@@ -48519,7 +48519,12 @@
  },
  "challenges": {
   "custom": [],
-  "overrides": {},
+  "overrides": {
+   "b51": {
+    "scope": "tournament",
+    "target": 2
+   }
+  },
   "log": {
    "player_szmjp29lq89": {
     "b01": [
