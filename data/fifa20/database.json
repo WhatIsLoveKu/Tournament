@@ -8439,7 +8439,7 @@
    "format": "swiss",
    "teamType": "club",
    "createdAt": "2026-12-11T17:57:34.139Z",
-   "updatedAt": "2026-12-30T09:50:45.198Z",
+   "updatedAt": "2026-12-30T10:32:45.618Z",
    "status": "active",
    "activeRound": 1,
    "teams": [
@@ -44636,6 +44636,13 @@
       "tid": "t_pw30iyagksb",
       "mid": null,
       "d": 1
+     },
+     {
+      "id": "cl_46vo2hkx1wn",
+      "at": "2026-12-30T10:32:13.799Z",
+      "tid": "t_pw30iyagksb",
+      "mid": null,
+      "d": 1
      }
     ],
     "b08": [
@@ -44663,6 +44670,13 @@
      {
       "id": "cl_8al0wby8z98",
       "at": "2026-12-22T21:39:59.228Z",
+      "tid": "t_pw30iyagksb",
+      "mid": null,
+      "d": 1
+     },
+     {
+      "id": "cl_yf0hvx8xqew",
+      "at": "2026-12-30T10:32:45.560Z",
       "tid": "t_pw30iyagksb",
       "mid": null,
       "d": 1
@@ -45242,6 +45256,11 @@
    },
    "player_epjubjplysl|b21|m:t_pw30iyagksb:-": {
     "at": "2026-12-30T09:50:45.198Z",
+    "tid": "t_pw30iyagksb",
+    "mid": null
+   },
+   "player_epjubjplysl|b08|t:t_pw30iyagksb": {
+    "at": "2026-12-30T10:32:45.618Z",
     "tid": "t_pw30iyagksb",
     "mid": null
    }
