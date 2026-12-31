@@ -8509,7 +8509,7 @@
    "format": "swiss",
    "teamType": "club",
    "createdAt": "2026-12-11T17:57:34.139Z",
-   "updatedAt": "2026-12-30T11:20:41.513Z",
+   "updatedAt": "2026-12-31T09:30:53.718Z",
    "status": "active",
    "activeRound": 1,
    "teams": [
@@ -48436,7 +48436,9 @@
       "yellow2": 0,
       "red2": 0,
       "status": "pending",
-      "createdAt": "2026-12-30T11:20:41.513Z"
+      "createdAt": "2026-12-30T11:20:41.513Z",
+      "playerStats1": [],
+      "playerStats2": []
      },
      {
       "id": "pfm_g2ouki9ndih",
@@ -48454,7 +48456,9 @@
       "yellow2": 0,
       "red2": 0,
       "status": "pending",
-      "createdAt": "2026-12-30T11:20:41.513Z"
+      "createdAt": "2026-12-30T11:20:41.513Z",
+      "playerStats1": [],
+      "playerStats2": []
      },
      {
       "id": "pfm_4t28vuondih",
@@ -48472,7 +48476,9 @@
       "yellow2": 0,
       "red2": 0,
       "status": "pending",
-      "createdAt": "2026-12-30T11:20:41.513Z"
+      "createdAt": "2026-12-30T11:20:41.513Z",
+      "playerStats1": [],
+      "playerStats2": []
      },
      {
       "id": "pfm_zcf5v6gndih",
@@ -48490,7 +48496,9 @@
       "yellow2": 0,
       "red2": 0,
       "status": "pending",
-      "createdAt": "2026-12-30T11:20:41.513Z"
+      "createdAt": "2026-12-30T11:20:41.513Z",
+      "playerStats1": [],
+      "playerStats2": []
      },
      {
       "id": "pfm_8h6oe9andih",
@@ -48508,7 +48516,9 @@
       "yellow2": 0,
       "red2": 0,
       "status": "pending",
-      "createdAt": "2026-12-30T11:20:41.513Z"
+      "createdAt": "2026-12-30T11:20:41.513Z",
+      "playerStats1": [],
+      "playerStats2": []
      },
      {
       "id": "pfm_3cdis6mndih",
@@ -48526,7 +48536,9 @@
       "yellow2": 0,
       "red2": 0,
       "status": "pending",
-      "createdAt": "2026-12-30T11:20:41.513Z"
+      "createdAt": "2026-12-30T11:20:41.513Z",
+      "playerStats1": [],
+      "playerStats2": []
      },
      {
       "id": "pfm_azgr6vpndih",
@@ -48544,7 +48556,9 @@
       "yellow2": 0,
       "red2": 0,
       "status": "pending",
-      "createdAt": "2026-12-30T11:20:41.513Z"
+      "createdAt": "2026-12-30T11:20:41.513Z",
+      "playerStats1": [],
+      "playerStats2": []
      },
      {
       "id": "pfm_len3xivndih",
@@ -48562,7 +48576,9 @@
       "yellow2": 0,
       "red2": 0,
       "status": "pending",
-      "createdAt": "2026-12-30T11:20:41.513Z"
+      "createdAt": "2026-12-30T11:20:41.513Z",
+      "playerStats1": [],
+      "playerStats2": []
      }
     ],
     "thirdPlaceMatch": true
@@ -48823,6 +48839,13 @@
      {
       "id": "cl_46vo2hkx1wn",
       "at": "2026-12-30T10:32:13.799Z",
+      "tid": "t_pw30iyagksb",
+      "mid": null,
+      "d": 1
+     },
+     {
+      "id": "cl_hr7qjxs6106",
+      "at": "2026-12-31T09:30:53.718Z",
       "tid": "t_pw30iyagksb",
       "mid": null,
       "d": 1
