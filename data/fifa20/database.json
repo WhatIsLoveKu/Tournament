@@ -8523,7 +8523,7 @@
    "format": "swiss",
    "teamType": "club",
    "createdAt": "2026-12-11T17:57:34.139Z",
-   "updatedAt": "2027-01-01T21:37:19.789Z",
+   "updatedAt": "2027-01-01T21:38:14.360Z",
    "status": "active",
    "activeRound": 1,
    "teams": [
@@ -52738,7 +52738,7 @@
         "min": 90
        }
       ],
-      "completedAt": "2027-01-01T21:37:16.274Z"
+      "completedAt": "2027-01-01T21:36:16.590Z"
      }
     ],
     "thirdPlaceMatch": true
