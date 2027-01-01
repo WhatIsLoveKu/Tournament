@@ -8516,7 +8516,7 @@
    "format": "swiss",
    "teamType": "club",
    "createdAt": "2026-12-11T17:57:34.139Z",
-   "updatedAt": "2027-01-01T20:44:09.403Z",
+   "updatedAt": "2027-01-01T20:45:28.003Z",
    "status": "active",
    "activeRound": 1,
    "teams": [
@@ -50592,11 +50592,258 @@
       "pen2": null,
       "yellow1": 0,
       "red1": 0,
-      "yellow2": 0,
+      "yellow2": 1,
       "red2": 0,
       "status": "complete",
       "createdAt": "2027-01-01T13:40:29.483Z",
-      "completedAt": "2027-01-01T20:44:08.884Z"
+      "completedAt": "2027-01-01T20:44:08.884Z",
+      "playerStats1": [
+       {
+        "fid": "fb_4o7mwmsz1zu",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 48,
+        "min": 90
+       },
+       {
+        "fid": "fb_ubiruckz1zu",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 51,
+        "min": 90
+       },
+       {
+        "fid": "fb_o5fjhkbz1zt",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 51,
+        "min": 90
+       },
+       {
+        "fid": "fb_olid1p9z1zu",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 52,
+        "min": 77
+       },
+       {
+        "fid": "fb_bwc8dulz1zt",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 46,
+        "min": 90
+       },
+       {
+        "fid": "fb_gwr96ehz1zu",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 52,
+        "min": 77
+       },
+       {
+        "fid": "fb_bjl7azsz1zu",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 49,
+        "min": 90
+       },
+       {
+        "fid": "fb_3elur1oz1zu",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 49,
+        "min": 90
+       },
+       {
+        "fid": "fb_2k5ylxrz1zt",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 60,
+        "min": 90
+       },
+       {
+        "fid": "fb_bygvt8mz1zu",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 60,
+        "min": 90
+       },
+       {
+        "fid": "fb_9ydwcrkz206",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 61,
+        "min": 90
+       },
+       {
+        "fid": "fb_nz2q6fgz1zu",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 62,
+        "min": 13
+       },
+       {
+        "fid": "fb_lhz9b5xghw3",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 60,
+        "min": 13
+       }
+      ],
+      "playerStats2": [
+       {
+        "fid": "fb_4gttlj4z1zw",
+        "gls": 1,
+        "ast": 1,
+        "yc": 0,
+        "rc": 0,
+        "avg": 94,
+        "min": 90
+       },
+       {
+        "fid": "fb_etgh4uwz1zt",
+        "gls": 1,
+        "ast": 0,
+        "yc": 1,
+        "rc": 0,
+        "avg": 85,
+        "min": 90
+       },
+       {
+        "fid": "fb_7qlqov1z1zv",
+        "gls": 1,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 87,
+        "min": 90
+       },
+       {
+        "fid": "fb_c0gt1v1z1zt",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 85,
+        "min": 90
+       },
+       {
+        "fid": "fb_oe2gyyfz1zt",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 78,
+        "min": 90
+       },
+       {
+        "fid": "fb_smy6tslz1zt",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 67,
+        "min": 66
+       },
+       {
+        "fid": "fb_hyzqtuhz1zt",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 65,
+        "min": 49
+       },
+       {
+        "fid": "fb_nrksqdtz20i",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 76,
+        "min": 90
+       },
+       {
+        "fid": "fb_e3pmp43z1zt",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 63,
+        "min": 77
+       },
+       {
+        "fid": "fb_vnrszjzz1zt",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 71,
+        "min": 90
+       },
+       {
+        "fid": "fb_xzm158mz1zt",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 71,
+        "min": 90
+       },
+       {
+        "fid": "fb_80c1ghdz1zt",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 65,
+        "min": 41
+       },
+       {
+        "fid": "fb_5wbl209z1zt",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 62,
+        "min": 24
+       },
+       {
+        "fid": "fb_eas7e9gz1zt",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 60,
+        "min": 13
+       }
+      ]
      },
      {
       "id": "pfm_dx8epdhiv1n",
@@ -50609,13 +50856,278 @@
       "score2": 1,
       "pen1": null,
       "pen2": null,
-      "yellow1": 0,
+      "yellow1": 2,
       "red1": 0,
       "yellow2": 0,
       "red2": 0,
       "status": "complete",
       "createdAt": "2027-01-01T13:40:29.483Z",
-      "completedAt": "2027-01-01T20:44:08.982Z"
+      "completedAt": "2027-01-01T20:44:08.982Z",
+      "playerStats1": [
+       {
+        "fid": "fb_soaaifmz1zt",
+        "gls": 1,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 78,
+        "min": 66
+       },
+       {
+        "fid": "fb_tfy2nnsz1zw",
+        "gls": 1,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 75,
+        "min": 26
+       },
+       {
+        "fid": "fb_w9vpgmmz20a",
+        "gls": 0,
+        "ast": 1,
+        "yc": 0,
+        "rc": 0,
+        "avg": 74,
+        "min": 90
+       },
+       {
+        "fid": "fb_swe8ynez1zw",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 54,
+        "min": 90
+       },
+       {
+        "fid": "fb_7tvrat9z1zw",
+        "gls": 0,
+        "ast": 0,
+        "yc": 1,
+        "rc": 0,
+        "avg": 62,
+        "min": 45
+       },
+       {
+        "fid": "fb_5l1vtcpz20c",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 77,
+        "min": 90
+       },
+       {
+        "fid": "fb_diqsk9yz207",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 67,
+        "min": 90
+       },
+       {
+        "fid": "fb_u9k4mi0z1zw",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 62,
+        "min": 90
+       },
+       {
+        "fid": "fb_vhur3e8z1zw",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 80,
+        "min": 66
+       },
+       {
+        "fid": "fb_f3o7yndz1zw",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 74,
+        "min": 90
+       },
+       {
+        "fid": "fb_uqx8glwz1zw",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 58,
+        "min": 45
+       },
+       {
+        "fid": "fb_x5p7iejz1zt",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 72,
+        "min": 66
+       },
+       {
+        "fid": "fb_lqj9rujz1zx",
+        "gls": 0,
+        "ast": 0,
+        "yc": 1,
+        "rc": 0,
+        "avg": 68,
+        "min": 47
+       },
+       {
+        "fid": "fb_h0g91puz1zw",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 73,
+        "min": 26
+       },
+       {
+        "fid": "fb_ag5gvu9z1zw",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 60,
+        "min": 47
+       },
+       {
+        "fid": "fb_nvelqzcz1zx",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 65,
+        "min": 26
+       }
+      ],
+      "playerStats2": [
+       {
+        "fid": "fb_xgnptcqz209",
+        "gls": 1,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 70,
+        "min": 90
+       },
+       {
+        "fid": "fb_xlrtr6ez20l",
+        "gls": 0,
+        "ast": 1,
+        "yc": 0,
+        "rc": 0,
+        "avg": 75,
+        "min": 90
+       },
+       {
+        "fid": "fb_yuflqh6z209",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 68,
+        "min": 90
+       },
+       {
+        "fid": "fb_rgz1y9cz209",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 69,
+        "min": 90
+       },
+       {
+        "fid": "fb_yggj30bz1zw",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 75,
+        "min": 90
+       },
+       {
+        "fid": "fb_ojp7eaxz1zv",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 66,
+        "min": 90
+       },
+       {
+        "fid": "fb_nzea3luz209",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 64,
+        "min": 90
+       },
+       {
+        "fid": "fb_5nxjdbbz1zw",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 70,
+        "min": 90
+       },
+       {
+        "fid": "fb_8fq2csnz1zv",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 66,
+        "min": 90
+       },
+       {
+        "fid": "fb_5mop1efz209",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 66,
+        "min": 83
+       },
+       {
+        "fid": "fb_8oaplmfz203",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 63,
+        "min": 88
+       },
+       {
+        "fid": "fb_uuvjxlwz209",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 59,
+        "min": 9
+       },
+       {
+        "fid": "fb_vbthz7az209",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 61,
+        "min": 4
+       }
+      ]
      },
      {
       "id": "pfm_9431ma4iv1n",
@@ -50630,11 +51142,285 @@
       "pen2": null,
       "yellow1": 0,
       "red1": 0,
-      "yellow2": 0,
+      "yellow2": 1,
       "red2": 0,
       "status": "complete",
       "createdAt": "2027-01-01T13:40:29.483Z",
-      "completedAt": "2027-01-01T20:44:09.150Z"
+      "completedAt": "2027-01-01T20:44:09.150Z",
+      "playerStats1": [
+       {
+        "fid": "fb_925rriez1zy",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 77,
+        "min": 90
+       },
+       {
+        "fid": "fb_c1p1etxz1zy",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 59,
+        "min": 66
+       },
+       {
+        "fid": "fb_fbi2a2oz206",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 69,
+        "min": 90
+       },
+       {
+        "fid": "fb_bqvvpu7z1zy",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 63,
+        "min": 90
+       },
+       {
+        "fid": "fb_syhmq91z1zt",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 70,
+        "min": 90
+       },
+       {
+        "fid": "fb_al0sqdrz1zx",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 68,
+        "min": 90
+       },
+       {
+        "fid": "fb_cen5gbqz1zy",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 68,
+        "min": 66
+       },
+       {
+        "fid": "fb_mjvpsnhz1zy",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 66,
+        "min": 66
+       },
+       {
+        "fid": "fb_a3h8cxaz1zy",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 57,
+        "min": 73
+       },
+       {
+        "fid": "fb_btve9q4z1zt",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 65,
+        "min": 90
+       },
+       {
+        "fid": "fb_73avr7cz1zy",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 58,
+        "min": 90
+       },
+       {
+        "fid": "fb_svfjqugz1zy",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 55,
+        "min": 29
+       },
+       {
+        "fid": "fb_gc78ad3z1zy",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 61,
+        "min": 22
+       },
+       {
+        "fid": "fb_wb3yb54z1zy",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 58,
+        "min": 2
+       },
+       {
+        "fid": "fb_c9xodyrz1zy",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 60,
+        "min": 29
+       },
+       {
+        "fid": "fb_rrgz6pbz1zy",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 65,
+        "min": 29
+       }
+      ],
+      "playerStats2": [
+       {
+        "fid": "fb_8p563z0z1zy",
+        "gls": 1,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 78,
+        "min": 90
+       },
+       {
+        "fid": "fb_ey83lc1z204",
+        "gls": 0,
+        "ast": 1,
+        "yc": 0,
+        "rc": 0,
+        "avg": 68,
+        "min": 90
+       },
+       {
+        "fid": "fb_aqce772z1zx",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 68,
+        "min": 90
+       },
+       {
+        "fid": "fb_7vry746z1zx",
+        "gls": 0,
+        "ast": 0,
+        "yc": 1,
+        "rc": 0,
+        "avg": 63,
+        "min": 49
+       },
+       {
+        "fid": "fb_4ccc9ulz1zx",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 60,
+        "min": 90
+       },
+       {
+        "fid": "fb_byp2lynz1zx",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 63,
+        "min": 90
+       },
+       {
+        "fid": "fb_54rv4yhz1zx",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 77,
+        "min": 90
+       },
+       {
+        "fid": "fb_1dyo93rz1zy",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 72,
+        "min": 90
+       },
+       {
+        "fid": "fb_agi4431z1zx",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 65,
+        "min": 90
+       },
+       {
+        "fid": "fb_90w6omzz1zx",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 62,
+        "min": 73
+       },
+       {
+        "fid": "fb_0bbejj4z204",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 69,
+        "min": 73
+       },
+       {
+        "fid": "fb_vdw2fduz1zx",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 67,
+        "min": 22
+       },
+       {
+        "fid": "fb_ha9caluz1zx",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 59,
+        "min": 46
+       },
+       {
+        "fid": "fb_xqf3mp7z1zx",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 65,
+        "min": 22
+       }
+      ]
      },
      {
       "id": "pfm_og0wsvqiv1n",
@@ -50647,13 +51433,260 @@
       "score2": 2,
       "pen1": null,
       "pen2": null,
-      "yellow1": 0,
+      "yellow1": 2,
       "red1": 0,
-      "yellow2": 0,
+      "yellow2": 2,
       "red2": 0,
       "status": "complete",
       "createdAt": "2027-01-01T13:40:29.483Z",
-      "completedAt": "2027-01-01T20:44:09.281Z"
+      "completedAt": "2027-01-01T20:44:09.281Z",
+      "playerStats1": [
+       {
+        "fid": "fb_cpsn0zsz1zt",
+        "gls": 2,
+        "ast": 1,
+        "yc": 0,
+        "rc": 0,
+        "avg": 91,
+        "min": 90
+       },
+       {
+        "fid": "fb_1meu1c4z1zt",
+        "gls": 1,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 76,
+        "min": 73
+       },
+       {
+        "fid": "fb_7z34ecwz1zt",
+        "gls": 1,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 70,
+        "min": 19
+       },
+       {
+        "fid": "fb_dyukthzz1zt",
+        "gls": 0,
+        "ast": 2,
+        "yc": 0,
+        "rc": 0,
+        "avg": 81,
+        "min": 73
+       },
+       {
+        "fid": "fb_catswhzz20d",
+        "gls": 0,
+        "ast": 1,
+        "yc": 0,
+        "rc": 0,
+        "avg": 80,
+        "min": 73
+       },
+       {
+        "fid": "fb_1xhu0izz20j",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 54,
+        "min": 90
+       },
+       {
+        "fid": "fb_1mx2qs4z1zy",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 67,
+        "min": 90
+       },
+       {
+        "fid": "fb_kx39xs7jxwa",
+        "gls": 0,
+        "ast": 0,
+        "yc": 1,
+        "rc": 0,
+        "avg": 72,
+        "min": 90
+       },
+       {
+        "fid": "fb_uao88x7z1zt",
+        "gls": 0,
+        "ast": 0,
+        "yc": 1,
+        "rc": 0,
+        "avg": 67,
+        "min": 83
+       },
+       {
+        "fid": "fb_tkqucrez1zt",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 52,
+        "min": 90
+       },
+       {
+        "fid": "fb_b27vvk4z20b",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 74,
+        "min": 90
+       },
+       {
+        "fid": "fb_j55rdiqz1zt",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 70,
+        "min": 90
+       },
+       {
+        "fid": "fb_q15hmqdz1zt",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 60,
+        "min": 9
+       },
+       {
+        "fid": "fb_ov642sojxvw",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 58,
+        "min": 19
+       },
+       {
+        "fid": "fb_ahwbu2bjxvw",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 68,
+        "min": 19
+       }
+      ],
+      "playerStats2": [
+       {
+        "fid": "fb_q7nbre2z202",
+        "gls": 1,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 74,
+        "min": 90
+       },
+       {
+        "fid": "fb_2ptoxflz202",
+        "gls": 1,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 75,
+        "min": 90
+       },
+       {
+        "fid": "fb_6nx4igjz202",
+        "gls": 0,
+        "ast": 1,
+        "yc": 0,
+        "rc": 0,
+        "avg": 72,
+        "min": 65
+       },
+       {
+        "fid": "fb_yy8gabiz202",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 54,
+        "min": 90
+       },
+       {
+        "fid": "fb_hgnm5tvz202",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 60,
+        "min": 90
+       },
+       {
+        "fid": "fb_t9nprxcz202",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 65,
+        "min": 90
+       },
+       {
+        "fid": "fb_zhrh4jlz202",
+        "gls": 0,
+        "ast": 0,
+        "yc": 1,
+        "rc": 0,
+        "avg": 60,
+        "min": 90
+       },
+       {
+        "fid": "fb_xra9iuoz202",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 67,
+        "min": 90
+       },
+       {
+        "fid": "fb_niji9fsghw4",
+        "gls": 0,
+        "ast": 0,
+        "yc": 1,
+        "rc": 0,
+        "avg": 84,
+        "min": 90
+       },
+       {
+        "fid": "fb_cb3qapez201",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 65,
+        "min": 90
+       },
+       {
+        "fid": "fb_8xs1uk0z202",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 68,
+        "min": 90
+       },
+       {
+        "fid": "fb_9gi2pjoz202",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 58,
+        "min": 27
+       }
+      ]
      }
     ],
     "thirdPlaceMatch": true
@@ -51704,6 +52737,16 @@
     "at": "2027-01-01T13:37:31.981Z",
     "tid": "t_pw30iyagksb",
     "mid": null
+   },
+   "player_epjubjplysl|b05|t:t_pw30iyagksb": {
+    "at": "2027-01-01T20:45:28.002Z",
+    "tid": "t_pw30iyagksb",
+    "mid": null
+   },
+   "player_epjubjplysl|b55|m:t_pw30iyagksb:pfm_og0wsvqiv1n": {
+    "at": "2027-01-01T20:45:28.002Z",
+    "tid": "t_pw30iyagksb",
+    "mid": "pfm_og0wsvqiv1n"
    }
   },
   "baselineAt": "2026-12-11T12:36:55.156Z"
