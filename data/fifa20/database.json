@@ -8506,6 +8506,13 @@
    "pos": "ST",
    "aliases": [],
    "fifaId": "246430"
+  },
+  {
+   "id": "fb_bk7gaytpl82",
+   "name": "Malo Gusto",
+   "pos": "RB",
+   "aliases": [],
+   "fifaId": "259307"
   }
  ],
  "tournaments": [
@@ -8516,7 +8523,7 @@
    "format": "swiss",
    "teamType": "club",
    "createdAt": "2026-12-11T17:57:34.139Z",
-   "updatedAt": "2027-01-01T21:12:08.175Z",
+   "updatedAt": "2027-01-01T21:13:37.203Z",
    "status": "active",
    "activeRound": 1,
    "teams": [
@@ -51706,10 +51713,266 @@
       "yellow1": 0,
       "red1": 0,
       "yellow2": 0,
-      "red2": 0,
+      "red2": 1,
       "status": "complete",
       "createdAt": "2027-01-01T20:45:56.297Z",
-      "completedAt": "2027-01-01T21:12:07.963Z"
+      "completedAt": "2027-01-01T21:12:07.963Z",
+      "playerStats1": [
+       {
+        "fid": "fb_x5p7iejz1zt",
+        "gls": 2,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 87,
+        "min": 120
+       },
+       {
+        "fid": "fb_vhur3e8z1zw",
+        "gls": 0,
+        "ast": 1,
+        "yc": 0,
+        "rc": 0,
+        "avg": 69,
+        "min": 120
+       },
+       {
+        "fid": "fb_swe8ynez1zw",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 60,
+        "min": 120
+       },
+       {
+        "fid": "fb_7tvrat9z1zw",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 57,
+        "min": 75
+       },
+       {
+        "fid": "fb_5l1vtcpz20c",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 58,
+        "min": 120
+       },
+       {
+        "fid": "fb_yggj30bz1zw",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 60,
+        "min": 45
+       },
+       {
+        "fid": "fb_u9k4mi0z1zw",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 56,
+        "min": 120
+       },
+       {
+        "fid": "fb_f3o7yndz1zw",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 56,
+        "min": 120
+       },
+       {
+        "fid": "fb_h0g91puz1zw",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 62,
+        "min": 45
+       },
+       {
+        "fid": "fb_uqx8glwz1zw",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 59,
+        "min": 120
+       },
+       {
+        "fid": "fb_soaaifmz1zt",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 61,
+        "min": 89
+       },
+       {
+        "fid": "fb_9p1uumkz1zw",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 60,
+        "min": 75
+       },
+       {
+        "fid": "fb_ag5gvu9z1zw",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 62,
+        "min": 75
+       },
+       {
+        "fid": "fb_bk7gaytpl82",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 61,
+        "min": 45
+       },
+       {
+        "fid": "fb_w9vpgmmz20a",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 64,
+        "min": 31
+       }
+      ],
+      "playerStats2": [
+       {
+        "fid": "fb_kx39xs7jxwa",
+        "gls": 1,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 75,
+        "min": 120
+       },
+       {
+        "fid": "fb_1meu1c4z1zt",
+        "gls": 1,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 76,
+        "min": 120
+       },
+       {
+        "fid": "fb_catswhzz20d",
+        "gls": 0,
+        "ast": 1,
+        "yc": 0,
+        "rc": 0,
+        "avg": 70,
+        "min": 120
+       },
+       {
+        "fid": "fb_1xhu0izz20j",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 57,
+        "min": 120
+       },
+       {
+        "fid": "fb_1mx2qs4z1zy",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 55,
+        "min": 120
+       },
+       {
+        "fid": "fb_xunatgpz206",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 54,
+        "min": 120
+       },
+       {
+        "fid": "fb_q5x15rqz206",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 59,
+        "min": 120
+       },
+       {
+        "fid": "fb_1u11f34z1zt",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 54,
+        "min": 120
+       },
+       {
+        "fid": "fb_b27vvk4z20b",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 57,
+        "min": 45
+       },
+       {
+        "fid": "fb_j55rdiqz1zt",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 1,
+        "avg": 34,
+        "min": 105
+       },
+       {
+        "fid": "fb_cb3qapez201",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 56,
+        "min": 91
+       },
+       {
+        "fid": "fb_tkqucrez1zt",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 57,
+        "min": 75
+       },
+       {
+        "fid": "fb_ov642sojxvw",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 61,
+        "min": 29
+       }
+      ]
      },
      {
       "id": "pfm_q35atvgpznt",
@@ -51722,13 +51985,269 @@
       "score2": 3,
       "pen1": null,
       "pen2": null,
-      "yellow1": 0,
+      "yellow1": 1,
       "red1": 0,
       "yellow2": 0,
       "red2": 0,
       "status": "complete",
       "createdAt": "2027-01-01T20:45:56.297Z",
-      "completedAt": "2027-01-01T21:12:08.045Z"
+      "completedAt": "2027-01-01T21:12:08.045Z",
+      "playerStats1": [
+       {
+        "fid": "fb_xzm158mz1zt",
+        "gls": 1,
+        "ast": 0,
+        "yc": 1,
+        "rc": 0,
+        "avg": 72,
+        "min": 90
+       },
+       {
+        "fid": "fb_vnrszjzz1zt",
+        "gls": 1,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 74,
+        "min": 90
+       },
+       {
+        "fid": "fb_etgh4uwz1zt",
+        "gls": 0,
+        "ast": 1,
+        "yc": 0,
+        "rc": 0,
+        "avg": 57,
+        "min": 90
+       },
+       {
+        "fid": "fb_c0gt1v1z1zt",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 53,
+        "min": 90
+       },
+       {
+        "fid": "fb_oe2gyyfz1zt",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 55,
+        "min": 45
+       },
+       {
+        "fid": "fb_smy6tslz1zt",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 47,
+        "min": 90
+       },
+       {
+        "fid": "fb_hyzqtuhz1zt",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 51,
+        "min": 90
+       },
+       {
+        "fid": "fb_nrksqdtz20i",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 55,
+        "min": 81
+       },
+       {
+        "fid": "fb_e3pmp43z1zt",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 56,
+        "min": 60
+       },
+       {
+        "fid": "fb_2k5ylxrz1zt",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 60,
+        "min": 90
+       },
+       {
+        "fid": "fb_4gttlj4z1zw",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 58,
+        "min": 90
+       },
+       {
+        "fid": "fb_80c1ghdz1zt",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 61,
+        "min": 45
+       },
+       {
+        "fid": "fb_7qlqov1z1zv",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 60,
+        "min": 30
+       },
+       {
+        "fid": "fb_5wbl209z1zt",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 57,
+        "min": 9
+       }
+      ],
+      "playerStats2": [
+       {
+        "fid": "fb_8p563z0z1zy",
+        "gls": 2,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 97,
+        "min": 90
+       },
+       {
+        "fid": "fb_agi4431z1zx",
+        "gls": 1,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 80,
+        "min": 90
+       },
+       {
+        "fid": "fb_90w6omzz1zx",
+        "gls": 0,
+        "ast": 1,
+        "yc": 0,
+        "rc": 0,
+        "avg": 77,
+        "min": 90
+       },
+       {
+        "fid": "fb_w50vugrz1zx",
+        "gls": 0,
+        "ast": 1,
+        "yc": 0,
+        "rc": 0,
+        "avg": 67,
+        "min": 29
+       },
+       {
+        "fid": "fb_aqce772z1zx",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 65,
+        "min": 90
+       },
+       {
+        "fid": "fb_7vry746z1zx",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 66,
+        "min": 90
+       },
+       {
+        "fid": "fb_4ccc9ulz1zx",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 68,
+        "min": 90
+       },
+       {
+        "fid": "fb_fbi2a2oz206",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 66,
+        "min": 90
+       },
+       {
+        "fid": "fb_ey83lc1z204",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 61,
+        "min": 45
+       },
+       {
+        "fid": "fb_1dyo93rz1zy",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 68,
+        "min": 90
+       },
+       {
+        "fid": "fb_54rv4yhz1zx",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 57,
+        "min": 76
+       },
+       {
+        "fid": "fb_0bbejj4z204",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 58,
+        "min": 61
+       },
+       {
+        "fid": "fb_ho6iaitz1zx",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 58,
+        "min": 45
+       },
+       {
+        "fid": "fb_39dfpcijxvu",
+        "gls": 0,
+        "ast": 0,
+        "yc": 0,
+        "rc": 0,
+        "avg": 58,
+        "min": 14
+       }
+      ]
      }
     ],
     "thirdPlaceMatch": true
