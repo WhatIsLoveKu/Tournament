@@ -8516,7 +8516,7 @@
    "format": "swiss",
    "teamType": "club",
    "createdAt": "2026-12-11T17:57:34.139Z",
-   "updatedAt": "2027-01-01T20:45:56.297Z",
+   "updatedAt": "2027-01-01T21:12:08.175Z",
    "status": "active",
    "activeRound": 1,
    "teams": [
@@ -8706,7 +8706,8 @@
      "playoffMatchIds": [
       "pfm_5bl5n4dn2wv",
       "pfm_zcf5v6gndih",
-      "pfm_9431ma4iv1n"
+      "pfm_9431ma4iv1n",
+      "pfm_q35atvgpznt"
      ],
      "eligible": true,
      "group": null,
@@ -8908,7 +8909,8 @@
      "playoffMatchIds": [
       "pfm_6d50cznn2wv",
       "pfm_8h6oe9andih",
-      "pfm_dx8epdhiv1n"
+      "pfm_dx8epdhiv1n",
+      "pfm_kc6rbzgpznt"
      ],
      "eligible": true,
      "group": null,
@@ -9420,7 +9422,8 @@
      "playoffMatchIds": [
       "pfm_mcq37eyn2wv",
       "pfm_3cdis6mndih",
-      "pfm_og0wsvqiv1n"
+      "pfm_og0wsvqiv1n",
+      "pfm_kc6rbzgpznt"
      ],
      "eligible": true,
      "group": null,
@@ -9593,7 +9596,8 @@
      "playoffMatchIds": [
       "pfm_4lly4urn2wv",
       "pfm_g2ouki9ndih",
-      "pfm_bpfizbviv1n"
+      "pfm_bpfizbviv1n",
+      "pfm_q35atvgpznt"
      ],
      "eligible": true,
      "group": null,
@@ -51694,17 +51698,18 @@
       "label": "1/2",
       "team1": "team_g54scydaq5u",
       "team2": "team_clinaaraq5u",
-      "winner": null,
-      "score1": null,
-      "score2": null,
-      "pen1": null,
-      "pen2": null,
+      "winner": "team_g54scydaq5u",
+      "score1": 2,
+      "score2": 2,
+      "pen1": 3,
+      "pen2": 1,
       "yellow1": 0,
       "red1": 0,
       "yellow2": 0,
       "red2": 0,
-      "status": "pending",
-      "createdAt": "2027-01-01T20:45:56.297Z"
+      "status": "complete",
+      "createdAt": "2027-01-01T20:45:56.297Z",
+      "completedAt": "2027-01-01T21:12:07.963Z"
      },
      {
       "id": "pfm_q35atvgpznt",
@@ -51712,17 +51717,18 @@
       "label": "1/2",
       "team1": "team_vohmfvdaq5u",
       "team2": "team_zij0g7caq5u",
-      "winner": null,
-      "score1": null,
-      "score2": null,
+      "winner": "team_zij0g7caq5u",
+      "score1": 2,
+      "score2": 3,
       "pen1": null,
       "pen2": null,
       "yellow1": 0,
       "red1": 0,
       "yellow2": 0,
       "red2": 0,
-      "status": "pending",
-      "createdAt": "2027-01-01T20:45:56.297Z"
+      "status": "complete",
+      "createdAt": "2027-01-01T20:45:56.297Z",
+      "completedAt": "2027-01-01T21:12:08.045Z"
      }
     ],
     "thirdPlaceMatch": true
