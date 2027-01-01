@@ -8516,7 +8516,7 @@
    "format": "swiss",
    "teamType": "club",
    "createdAt": "2026-12-11T17:57:34.139Z",
-   "updatedAt": "2027-01-01T20:45:28.003Z",
+   "updatedAt": "2027-01-01T20:45:56.297Z",
    "status": "active",
    "activeRound": 1,
    "teams": [
@@ -51687,6 +51687,42 @@
         "min": 27
        }
       ]
+     },
+     {
+      "id": "pfm_kc6rbzgpznt",
+      "roundKey": "sf",
+      "label": "1/2",
+      "team1": "team_g54scydaq5u",
+      "team2": "team_clinaaraq5u",
+      "winner": null,
+      "score1": null,
+      "score2": null,
+      "pen1": null,
+      "pen2": null,
+      "yellow1": 0,
+      "red1": 0,
+      "yellow2": 0,
+      "red2": 0,
+      "status": "pending",
+      "createdAt": "2027-01-01T20:45:56.297Z"
+     },
+     {
+      "id": "pfm_q35atvgpznt",
+      "roundKey": "sf",
+      "label": "1/2",
+      "team1": "team_vohmfvdaq5u",
+      "team2": "team_zij0g7caq5u",
+      "winner": null,
+      "score1": null,
+      "score2": null,
+      "pen1": null,
+      "pen2": null,
+      "yellow1": 0,
+      "red1": 0,
+      "yellow2": 0,
+      "red2": 0,
+      "status": "pending",
+      "createdAt": "2027-01-01T20:45:56.297Z"
      }
     ],
     "thirdPlaceMatch": true
