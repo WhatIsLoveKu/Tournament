@@ -8523,7 +8523,7 @@
    "format": "swiss",
    "teamType": "club",
    "createdAt": "2026-12-11T17:57:34.139Z",
-   "updatedAt": "2027-01-01T21:16:17.561Z",
+   "updatedAt": "2027-01-01T21:34:04.686Z",
    "status": "active",
    "activeRound": 1,
    "teams": [
@@ -9430,7 +9430,8 @@
       "pfm_mcq37eyn2wv",
       "pfm_3cdis6mndih",
       "pfm_og0wsvqiv1n",
-      "pfm_kc6rbzgpznt"
+      "pfm_kc6rbzgpznt",
+      "pfm_ejb4hn9sw82"
      ],
      "eligible": true,
      "group": null,
@@ -9604,7 +9605,8 @@
       "pfm_4lly4urn2wv",
       "pfm_g2ouki9ndih",
       "pfm_bpfizbviv1n",
-      "pfm_q35atvgpznt"
+      "pfm_q35atvgpznt",
+      "pfm_ejb4hn9sw82"
      ],
      "eligible": true,
      "group": null,
@@ -52255,17 +52257,18 @@
       "label": "Матч за 3 місце",
       "team1": "team_vohmfvdaq5u",
       "team2": "team_clinaaraq5u",
-      "winner": null,
-      "score1": null,
-      "score2": null,
+      "winner": "team_clinaaraq5u",
+      "score1": 2,
+      "score2": 3,
       "pen1": null,
       "pen2": null,
       "yellow1": 0,
       "red1": 0,
       "yellow2": 0,
       "red2": 0,
-      "status": "pending",
-      "createdAt": "2027-01-01T21:16:11.426Z"
+      "status": "complete",
+      "createdAt": "2027-01-01T21:16:11.426Z",
+      "completedAt": "2027-01-01T21:34:04.606Z"
      },
      {
       "id": "pfm_5lyyv66t0yh",
