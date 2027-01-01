@@ -8508,7 +8508,7 @@
    "fifaId": "246430"
   },
   {
-   "id": "fb_bk7gaytpl82",
+   "id": "fb_z96nkylqm7z",
    "name": "Malo Gusto",
    "pos": "RB",
    "aliases": [],
@@ -8523,7 +8523,7 @@
    "format": "swiss",
    "teamType": "club",
    "createdAt": "2026-12-11T17:57:34.139Z",
-   "updatedAt": "2027-01-01T21:13:37.203Z",
+   "updatedAt": "2027-01-01T21:14:25.152Z",
    "status": "active",
    "activeRound": 1,
    "teams": [
@@ -51836,7 +51836,7 @@
         "min": 75
        },
        {
-        "fid": "fb_bk7gaytpl82",
+        "fid": "fb_z96nkylqm7z",
         "gls": 0,
         "ast": 0,
         "yc": 0,
