@@ -8523,7 +8523,7 @@
    "format": "swiss",
    "teamType": "club",
    "createdAt": "2026-12-11T17:57:34.139Z",
-   "updatedAt": "2027-01-01T21:14:25.152Z",
+   "updatedAt": "2027-01-01T21:16:17.561Z",
    "status": "active",
    "activeRound": 1,
    "teams": [
@@ -52248,6 +52248,42 @@
         "min": 14
        }
       ]
+     },
+     {
+      "id": "pfm_ejb4hn9sw82",
+      "roundKey": "third",
+      "label": "Матч за 3 місце",
+      "team1": "team_vohmfvdaq5u",
+      "team2": "team_clinaaraq5u",
+      "winner": null,
+      "score1": null,
+      "score2": null,
+      "pen1": null,
+      "pen2": null,
+      "yellow1": 0,
+      "red1": 0,
+      "yellow2": 0,
+      "red2": 0,
+      "status": "pending",
+      "createdAt": "2027-01-01T21:16:11.426Z"
+     },
+     {
+      "id": "pfm_5lyyv66t0yh",
+      "roundKey": "final",
+      "label": "Фінал",
+      "team1": "team_g54scydaq5u",
+      "team2": "team_zij0g7caq5u",
+      "winner": null,
+      "score1": null,
+      "score2": null,
+      "pen1": null,
+      "pen2": null,
+      "yellow1": 0,
+      "red1": 0,
+      "yellow2": 0,
+      "red2": 0,
+      "status": "pending",
+      "createdAt": "2027-01-01T21:16:17.561Z"
      }
     ],
     "thirdPlaceMatch": true
